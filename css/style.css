@@ -1011,3 +1011,28 @@ a.rating:hover { border-color: var(--ink); transform: translateY(-5px); }
 .to-top:hover { background: var(--ink); color: var(--paper); }
 .to-top:hover .to-top__arrow { transform: translateY(-3px); }
 .nav.is-open ~ .to-top { opacity: 0; pointer-events: none; }
+
+/* ---------- Music button (bottom-left) ---------- */
+.music {
+  position: fixed; left: 20px; bottom: 20px; z-index: 55;
+  display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%;
+  background: rgba(250,247,244,.92); color: var(--ink); box-shadow: 0 10px 26px -10px rgba(0,0,0,.35);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); cursor: pointer;
+  transition: background .3s, color .3s, transform .4s var(--ease);
+}
+.music:hover { background: var(--ink); color: var(--paper); transform: scale(1.06); }
+.music svg { grid-area: 1 / 1; width: 22px; height: 22px; transition: opacity .3s, transform .4s var(--ease); }
+.music__on { opacity: 0; transform: scale(.6); }
+.music.is-playing .music__on { opacity: 1; transform: none; }
+.music.is-playing .music__off { opacity: 0; transform: scale(.6); }
+.music__bars { position: absolute; right: 7px; top: 9px; display: flex; align-items: flex-end; gap: 2px; height: 10px; opacity: 0; transition: opacity .3s; }
+.music.is-playing .music__bars { opacity: 1; }
+.music__bars i { width: 2px; height: 100%; border-radius: 1px; background: var(--rose); transform-origin: bottom; animation: musicBar 1s ease-in-out infinite; }
+.music__bars i:nth-child(2) { animation-delay: .25s; }
+.music__bars i:nth-child(3) { animation-delay: .5s; }
+@keyframes musicBar { 0%, 100% { transform: scaleY(.3); } 50% { transform: scaleY(1); } }
+.music:not(.is-playing)::after { /* gentle pulse so people notice they can turn music on */
+  content: ""; position: absolute; inset: 0; border-radius: 50%; border: 1px solid var(--rose); animation: waPulse 2.4s ease-out infinite; pointer-events: none;
+}
+.nav.is-open ~ .music { opacity: 0; pointer-events: none; }
+@media (max-width: 820px) { .hero .badge { display: none; } } /* on phones the spinning badge would sit under the music button; the booking buttons are right above it */
