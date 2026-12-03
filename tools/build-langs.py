@@ -41,7 +41,7 @@ def alternates(page):
     return "\n".join(out)
 
 
-def menu(lang, page, label):
+def menu(lang, page, label, extra=""):
     base = "" if lang == "en" else "../"
     cur = next(l for l in LANGS if l[0] == lang)
     items = []
@@ -50,7 +50,7 @@ def menu(lang, page, label):
         href = href or "./"
         here = ' aria-current="page"' if c == lang else ""
         items.append(f'          <li><a href="{href}" hreflang="{c}" lang="{c}"{here}><b>{short}</b> {name}</a></li>')
-    return (f'      <div class="lang" data-lang-menu>\n'
+    return (f'      <div class="lang{extra}" data-lang-menu>\n'
             f'        <button class="lang__btn" type="button" aria-expanded="false" aria-label="{label}: {cur[1]}">'
             f'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>'
             f'<path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
@@ -58,9 +58,11 @@ def menu(lang, page, label):
             f'        <ul class="lang__list">\n' + "\n".join(items) + '\n        </ul>\n      </div>')
 
 
-def set_block(html, name, content, src):
+def set_block(html, name, content, src, optional=False):
     pat = re.compile(rf"( *)<!-- i18n:{name} -->.*?<!-- /i18n:{name} -->", re.S)
     if not pat.search(html):
+        if optional:
+            return html
         sys.exit(f"{src}: marker <!-- i18n:{name} --> not found")
     return pat.sub(lambda m: f"{m.group(1)}<!-- i18n:{name} -->\n{content}\n{m.group(1)}<!-- /i18n:{name} -->", html, count=1)
 
@@ -90,6 +92,7 @@ def main():
     for page, (f, _) in PAGES.items():
         html = set_block(sources[page], "alternates", alternates(page), f)
         html = set_block(html, "menu", menu("en", page, en_meta["langLabel"]), f)
+        html = set_block(html, "menuhero", menu("en", page, en_meta["langLabel"], " lang--hero"), f, optional=True)
         html = set_block(html, "data", "", f)
         sources[page] = html
         (ROOT / f).write_text(html, encoding="utf-8")
@@ -103,6 +106,7 @@ def main():
         for page, (f, _) in PAGES.items():
             html = sources[page]
             html = set_block(html, "menu", menu(code, page, meta["langLabel"]), f)
+            html = set_block(html, "menuhero", menu(code, page, meta["langLabel"], " lang--hero"), f, optional=True)
             prod = dict(meta["products"])
             for k in ("types", "text"):  # lists follow the order in products-en.json
                 if isinstance(prod.get(k), list):

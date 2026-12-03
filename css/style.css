@@ -940,15 +940,17 @@ a.rating:hover { border-color: var(--ink); transform: translateY(-5px); }
 .lang__list a b { width: 26px; font-size: 11px; letter-spacing: .1em; color: var(--rose); }
 .lang__list a:hover { background: var(--paper-2); }
 .lang__list a[aria-current] { background: var(--paper-2); font-weight: 600; }
+/* in the top bar: right after the links on desktop, next to the burger on phones/tablets */
+.nav > .lang { margin-left: 14px; }
 @media (max-width: 1280px) {
-  /* inside the full-screen mobile menu: show every language as a chip, no dropdown */
-  .nav__links .lang { order: 99; }
-  .nav__links .lang__btn { display: none; }
-  .nav__links .lang__list { position: static; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 340px; padding: 0; background: none; border: 0; box-shadow: none; opacity: 1; transform: none; pointer-events: auto; }
-  .nav__links .lang__list a { padding: 6px 10px; border: 1px solid rgba(255,255,255,.3); border-radius: 20px; color: var(--paper); font-size: 12px !important; }
-  .nav__links .lang__list a b { display: none; }
-  .nav__links .lang__list a[aria-current] { background: var(--paper); color: var(--ink); }
+  .nav > .lang { margin-left: auto; margin-right: 12px; position: relative; z-index: 2; }
+  .nav.is-open > .lang { opacity: 0; pointer-events: none; }
 }
+/* on top of the hero video */
+.lang--hero { position: absolute; top: 18px; right: var(--gutter); z-index: 3; opacity: 0; transition: opacity 1s var(--ease) 2s; }
+.is-loaded .lang--hero { opacity: 1; }
+.lang--hero .lang__btn { height: 38px; padding: 0 14px; color: #fff; border-color: rgba(255,255,255,.55); background: rgba(22,22,22,.28); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-size: 12px; }
+.lang--hero .lang__btn:hover, .lang--hero.is-open .lang__btn { background: #fff; color: var(--ink); border-color: #fff; }
 /* tighter desktop nav so both languages fit next to the logo */
 @media (min-width: 1281px) and (max-width: 1700px) {
   .nav__links { gap: clamp(14px, 1.5vw, 26px); }
