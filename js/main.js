@@ -522,6 +522,11 @@ const T = {
 
   /* ---------- Hero video ---------- */
   const video = $(".video-hero__video");
+  // phones get their own vertical video + poster (the <source media> attribute is not honoured by every browser)
+  if (matchMedia("(max-width: 767px)").matches) {
+    video.poster = BASE + "assets/hero-poster-mobile.jpg";
+    if (!/hero-mobile/.test(video.currentSrc || "")) { video.src = BASE + "assets/hero-mobile-v2.mp4"; video.load(); }
+  }
   if (reduceMotion) { video.autoplay = false; video.pause(); }
   else video.play().catch(() => {}); // some browsers need a nudge even when muted
 
