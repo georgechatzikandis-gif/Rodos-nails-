@@ -121,22 +121,26 @@ const LIPS = [
   { img: "assets/lips/l02.jpg", w: 922, h: 1152, tags: [], alt: "Soft red lip colour" },
 ];
 
-/* ---- Language: the Greek page (el/) sets <html lang="el" data-base="../"> ---- */
-const LANG = document.documentElement.lang === "el" ? "el" : "en";
+/* ---- Language: translated pages (el/, ru/, de/ ...) set <html lang="xx" data-base="../">
+   and inject window.I18N.ui with the strings below (tools/i18n/<lang>.json) ---- */
+const LANG = document.documentElement.lang || "en";
 const BASE = document.documentElement.dataset.base || ""; // prefix for asset paths built in JS
+const EN_UI = {
+  days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  daysOn: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+  closed: "Closed", openNow: "Open now", closingSoon: "Closing soon", closedNow: "Closed now",
+  todayUntil: "Today until {t}", closesIn: "Closes in {d}", opens: "Opens {when} at {t}",
+  today: "today", tomorrow: "tomorrow", inDur: "in {d}", todayBadge: "Today",
+  d: "d", h: "h", min: "min", lessMin: "less than a minute", view: "View +", viewLarger: "view larger", hello: "Hello!",
+};
+const UI = Object.assign({}, EN_UI, (window.I18N && window.I18N.ui) || {});
+const fill = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
 const T = {
-  en: { days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], on: d => d,
-        closed: "Closed", openNow: "Open now", closingSoon: "Closing soon", closedNow: "Closed now",
-        todayUntil: t => `Today until ${t}`, closesIn: d => `Closes in ${d}`,
-        opens: (when, t) => `Opens ${when} at ${t}`, today: "today", tomorrow: "tomorrow", inDur: d => `in ${d}`,
-        d: "d", h: "h", min: "min", lessMin: "less than a minute", view: "View +", viewLarger: "view larger", hello: "Hello!" },
-  el: { days: ["Δευτέρα", "Τρίτη", "Τετάρτη", "Πέμπτη", "Παρασκευή", "Σάββατο", "Κυριακή"],
-        on: d => (d === "Σάββατο" ? "το " : "την ") + d,
-        closed: "Κλειστά", openNow: "Ανοιχτά τώρα", closingSoon: "Κλείνουμε σύντομα", closedNow: "Κλειστά τώρα",
-        todayUntil: t => `Σήμερα έως ${t}`, closesIn: d => `Κλείνουμε σε ${d}`,
-        opens: (when, t) => `Ανοίγουμε ${when} στις ${t}`, today: "σήμερα", tomorrow: "αύριο", inDur: d => `σε ${d}`,
-        d: "ημ.", h: "ώρ.", min: "λεπ.", lessMin: "λιγότερο από ένα λεπτό", view: "Προβολή +", viewLarger: "μεγέθυνση", hello: "Γεια σας!" },
-}[LANG];
+  ...UI,
+  on: d => UI.daysOn[UI.days.indexOf(d)] || d,
+  todayUntil: t => fill(UI.todayUntil, { t }), closesIn: d => fill(UI.closesIn, { d }),
+  opens: (when, t) => fill(UI.opens, { when, t }), inDur: d => fill(UI.inDur, { d }),
+};
 
 (() => {
   const $ =(s, el = document) => el.querySelector(s);
@@ -385,6 +389,15 @@ const T = {
     }
   });
 
+  /* ---------- Language menu ---------- */
+  $$("[data-lang-menu]").forEach(m => {
+    const btn = $(".lang__btn", m);
+    const set = open => { m.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", open); };
+    btn.addEventListener("click", e => { e.stopPropagation(); set(!m.classList.contains("is-open")); });
+    document.addEventListener("click", e => { if (!m.contains(e.target)) set(false); });
+    addEventListener("keydown", e => { if (e.key === "Escape") set(false); });
+  });
+
   /* ---------- Live opening hours ---------- */
   const toMin = t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
   const fmtDur = m => {
@@ -410,7 +423,7 @@ const T = {
     .map(h => `<span style="left:${pos(h * 60)}%">${String(h).padStart(2, "0")}:00</span>`).join("");
   $(".week__days").innerHTML = CONFIG.hours.map(([name, h], i) => `
     <div class="day${h ? "" : " is-closed"}" style="--i:${i}">
-      <span class="day__name"><span class="day__full">${T.days[i]}</span><span class="day__short">${T.days[i].slice(0, 3)}</span></span>
+      <span class="day__name" data-today="${T.todayBadge}"><span class="day__full">${T.days[i]}</span><span class="day__short">${T.days[i].slice(0, 3)}</span></span>
       <div class="day__track">${h ? `<span class="day__bar" style="left:${pos(toMin(h[0]))}%;width:${pos(toMin(h[1])) - pos(toMin(h[0]))}%"></span>` : ""}<span class="day__now"></span></div>
       <span class="day__time">${h ? `${h[0]} – ${h[1]}` : T.closed}</span>
     </div>`).join("");

@@ -1,0 +1,206 @@
+001|<title>MAG Nails Rhodes · Onglerie, Manucure &amp; Maquillage Permanent</title>
+002|content="Onglerie à Rhodes, Grèce. Manucure, vernis semi-permanent, rubber base, nail art, pédicure, sourcils poudrés, lip blush, rehaussement de cils &amp; brow lamination. Noté 5/5. Réservez en ligne."
+003|<meta property="og:title" content="MAG Nails &amp; Beauty Shop · Onglerie à Rhodes" />
+004|<meta name="geo.placename" content="Rhodes" />
+005|"description": "Onglerie et institut de beauté à Rhodes, Grèce : manucure, vernis semi-permanent, rubber base, nail art, pédicure, maquillage permanent des sourcils et des lèvres, rehaussement de cils et brow lamination."
+006|=
+007|<p class="eyebrow hero__eyebrow">Onglerie &amp; institut de beauté · Rhodes</p>
+008|Manucures précises, gel impeccable et nail art peint à la main dans un studio calme et moderne, au cœur de Rhodes.
+009|<p class="eyebrow reveal">FAQ · Onglerie à Rhodes</p>
+010|Questions <em>fréquentes</em></h2>
+011|<li><a href="#faq">FAQ</a></li>
+012|Où se trouve MAG Nails à Rhodes ?
+013|MAG Nails and Beauty Shop est une onglerie et un institut de beauté situé au 4 rue Alexandrou Papadiamanti, dans la ville de Rhodes, sur l’île de Rhodes, en Grèce.
+014|Quels soins des ongles et de beauté proposez-vous à Rhodes ?
+015|Manucure, vernis semi-permanent et rubber base, renforcement des ongles au gel et à l’acrygel, nail art, pédicure et soins des pieds, sourcils permanents (sourcils poudrés), maquillage semi-permanent des lèvres, rehaussement et teinture des cils, brow lamination et épilation à la cire.
+016|Comment réserver un rendez-vous ongles à Rhodes ?
+017|Réservez en ligne via Treatwell à tout moment, de jour comme de nuit. Vous pouvez aussi appeler le +30 22410 69344 ou envoyer un message WhatsApp au +30 6955 36 9825.
+018|Faites-vous du maquillage permanent des sourcils et des lèvres à Rhodes ?
+019|Oui. Chaque sourcil permanent est dessiné sur mesure pour votre visage. Nous proposons les sourcils poudrés, la correction d’anciens tatouages de sourcils et le lip blush semi-permanent, avec une retouche après cicatrisation.
+020|Proposez-vous la pédicure et des soins pour les talons crevassés ?
+021|Oui. Notre soin pédicure élimine la peau sèche et les talons crevassés et laisse vos pieds doux et hydratés. Nous traitons aussi les ongles incarnés, les callosités, les cors et les ongles épaissis.
+022|Quels sont vos horaires d’ouverture ?
+023|Du lundi au jeudi de 09:00 à 20:00, le vendredi de 12:00 à 20:00, le samedi de 09:00 à 17:00. Fermé le dimanche.
+024|content="Ongles, pédicure, sourcils permanents, cils et lèvres à Rhodes. Réservez en ligne."
+025|=
+026|=
+027|>Produits</a>
+028|>Prestations</a>
+029|>Galerie</a>
+030|<a href="#pedicure">Pédicure</a>
+031|<a href="#brows">Sourcils</a>
+032|<a href="#lashes">Cils</a>
+033|<a href="#lips">Lèvres</a>
+034|<a href="#about">À propos</a>
+035|<a href="#hours">Horaires</a>
+036|<a href="#visit">Contact</a>
+037|>Réserver</a>
+038|aria-label="Ouvrir le menu"
+039|aria-label="Un aperçu du studio MAG Nails"
+040|aria-label="Défiler vers le bas"
+041|<span class="scroll-down__text">Défiler</span>
+042|<p class="eyebrow reveal">Ritzy Nails · Boutique</p>
+043|Découvrez nos <em>produits</em></h2>
+044|Gels de construction, bases et vernis semi-permanents : les mêmes produits professionnels que nous utilisons au studio, désormais disponibles pour vous.
+045|<span>Voir nos produits</span>
+046|>Boutique en ligne ↗</a>
+047|Des détails qui <em>parlent</em> pour vous.</h1>
+048|>Réserver en ligne</a>
+049|>Voir les prestations</a>
+050|>Nos produits</a>
+051|aria-label="Réserver sur Treatwell"
+052|lengthAdjust="spacing">RÉSERVER · NAILS &amp; BEAUTY · RÉSERVER · NAILS &amp; BEAUTY ·</textPath>
+053|<span>Manucure</span><i>✦</i><span>Pédicure</span><i>✦</i><span>Semi-permanent</span><i>✦</i><span>Nail Art</span><i>✦</i><span>Sourcils &amp; Cils</span><i>✦</i><span>Épilation</span><i>✦</i>
+054|>01 — Prestations<
+055|>Nos prestations</h2>
+056|data-tab="nails">Ongles</button>
+057|data-tab="feet">Pédicure</button>
+058|data-tab="beauty">Beauté</button>
+059|>Réserver →</a>
+060|<h3>Manucure</h3><p>Forme, soin des cuticules &amp; vernis</p>
+061|<h3>Rubber Base</h3><p>Base solide et souple pour ongles naturels, qui tient longtemps</p>
+062|<h3>Renforcement Gel &amp; Acrygel</h3><p>Plus de résistance pour vos ongles naturels</p>
+063|<h3>Nail Art</h3><p>French, ombré et designs personnalisés</p>
+064|<h3>Manucure Homme</h3><p>Net, soigné et naturel</p>
+065|<h3>Dépose d’ongles &amp; de gel</h3><p>Dépose en douceur qui protège l’ongle naturel</p>
+066|<h3>Pédicure avec vernis</h3><p>Soin complet des pieds avec la couleur de votre choix</p>
+067|<h3>Soin pédicure</h3><p>Soin profond pour peau sèche et talons crevassés</p>
+068|<h3>Soins des pieds</h3><p>Ongles incarnés, callosités, cors, ongles épaissis &amp; abîmés</p>
+069|<h3>Sourcils permanents (Powder Brows)</h3><p>Dessinés sur mesure pour votre visage</p>
+070|<h3>Correction de tatouage de sourcils</h3><p>Un look frais et naturel sur un ancien tatouage</p>
+071|<h3>Maquillage semi-permanent des lèvres</h3><p>Lip blush et aquarelle lips, couleur douce et naturelle</p>
+072|<h3>Épilation des sourcils</h3><p>À la cire, à la pince ou au fil</p>
+073|<h3>Brow Lamination</h3><p>Sourcils plus fournis, brossés et structurés</p>
+074|<h3>Teinture des sourcils</h3><p>Couleur et définition pour vos sourcils</p>
+075|<h3>Rehaussement &amp; teinture des cils</h3><p>Une courbe naturelle et de la couleur pour vos propres cils</p>
+076|<h3>Épilation du visage</h3><p>Lèvre supérieure et visage</p>
+077|>02 — Nos réalisations<
+078|Fait chez <em>MAG</em></h2>
+079|De vraies réalisations de notre studio. Touchez une photo ou une vidéo pour la voir de près.
+080|>03 — Pédicure<
+081|Des pas tout <em>doux</em></h2>
+082|<p class="eyebrow reveal">Avant &amp; après</p>
+083|Des talons secs et crevassés à des pieds doux et sains
+084|Notre pédicure prend soin de tout le pied : la peau sèche et les talons crevassés sont retirés en douceur, la peau est lissée et hydratée, et vos ongles sont limés et finis avec votre couleur préférée.
+085|Faites glisser la barre sur la photo pour voir la différence
+086|alt="Après la pédicure : talons lisses et sains"
+087|alt="Avant la pédicure : talons secs et crevassés"
+088|aria-hidden="true">Avant</span>
+089|aria-hidden="true">Après</span>
+090|aria-label="Comparer avant et après : glissez vers la gauche pour voir davantage le résultat"
+091|>04 — Sourcils<
+092|Des sourcils <em>dessinés</em> pour vous</h2>
+093|aria-label="Cliente montrant ses nouveaux sourcils permanents"
+094|<p class="eyebrow reveal">Maquillage permanent</p>
+095|Sourcils permanents, dessinés sur mesure
+096|Chaque sourcil permanent commence par un dessin. Nous mesurons et dessinons d’abord la forme sur votre visage, la validons ensemble, puis seulement nous commençons, pour un résultat adapté à vos traits et naturel.
+097|<h4>Dessin</h4><p>La forme est mesurée et dessinée selon votre visage.</p>
+098|<h4>Tatouage</h4><p>Sourcils poudrés tout en douceur, ou correction d’un ancien tatouage.</p>
+099|<h4>Retouche</h4><p>Après cicatrisation, nous perfectionnons le résultat.</p>
+100|aria-label="Filtrer les résultats"
+101|aria-pressed="true">Tout <span
+102|aria-pressed="false">Avant &amp; après <span
+103|>05 — Cils<
+104|Des cils qui vous <em>subliment</em></h2>
+105|<p class="eyebrow reveal">Rehaussement de cils &amp; soin des sourcils</p>
+106|Vos propres cils, joliment rehaussés
+107|Sans extensions, sans colle : le rehaussement courbe et ouvre vos cils naturels, et la teinture leur donne de l’intensité. Associez-le à une brow lamination ou à une épilation des sourcils pour un regard frais et soigné pendant des semaines.
+108|<h4>Rehaussement &amp; teinture</h4><p>Une courbe naturelle et une couleur plus intense pour vos cils.</p>
+109|<h4>Brow lamination</h4><p>Sourcils brossés, plus fournis et parfaitement fixés.</p>
+110|<h4>Épilation &amp; teinture des sourcils</h4><p>Une forme nette et une couleur qui encadrent vos yeux.</p>
+111|Réveillez-vous belle · restez naturelle sans effort
+112|aria-label="Rehaussement et teinture des cils, avant et après"
+113|aria-label="Filtrer les résultats cils"
+114|aria-pressed="false">Brow lamination <span
+115|>06 — Lèvres<
+116|Des lèvres <em>délicatement</em> sublimées</h2>
+117|<p class="eyebrow reveal">Maquillage semi-permanent</p>
+118|>Maquillage semi-permanent des lèvres</h3>
+119|Une couleur douce et naturelle et un contour défini pour vos lèvres. Nous choisissons la teinte ensemble et adaptons la forme à votre visage, pour des lèvres fraîches chaque jour, sans rouge à lèvres.
+120|<h4>Couleur</h4><p>Nous choisissons la teinte qui vous va, du rose doux au rouge profond.</p>
+121|<h4>Forme</h4><p>Le contour des lèvres est dessiné et la couleur appliquée en douceur.</p>
+122|<h4>Cicatrisation &amp; retouche</h4><p>La couleur s’adoucit en cicatrisant et peut être ravivée plus tard.</p>
+123|Lip blush · aquarelle lips · retouche couleur
+124|aria-label="Gros plan d’une couleur semi-permanente des lèvres"
+125|aria-label="Filtrer les résultats lèvres"
+126|aria-pressed="false">Résultats cicatrisés <span
+127|aria-label="Nos réalisations" hidden
+128|aria-label="Fermer"
+129|aria-label="Précédent"
+130|aria-label="Suivant"
+131|aria-label="Boutique en ligne"
+132|<p class="eyebrow reveal">Achat en ligne</p>
+133|Les produits que nous <em>adorons</em>, maintenant pour vous</h2>
+134|Vernis semi-permanents, bases de construction et soins des ongles Ritzy Nails, les mêmes produits que nous utilisons au studio. Commandez en ligne et faites-vous livrer.
+135|<span>Visiter la boutique</span>
+136|alt="Une prothésiste ongulaire de MAG Nails réalisant une manucure gel au studio"
+137|>07 — Le studio<
+138|Des lignes nettes. Des mains <em>attentives</em>.</h2>
+139|Chez MAG Nails &amp; Beauty Shop, nous pensons que de beaux ongles se jouent dans les détails : la forme parfaite, des cuticules nettes et une couleur qui tient. Chaque rendez-vous commence par un échange, pour que vous repartiez avec exactement ce que vous vouliez.
+140|Outils stérilisés pour chaque cliente
+141|Marques premium de gel &amp; vernis
+142|Nail art personnalisé sur demande
+143|Ambiance détendue et chaleureuse
+144|>08 — Votre visite<
+145|>Comment ça marche</h2>
+146|<h3>Réserver</h3><p>Choisissez une prestation et un horaire qui vous conviennent.</p>
+147|<h3>Conseil</h3><p>Nous choisissons ensemble la forme, la longueur et la couleur.</p>
+148|<h3>Détente</h3><p>Installez-vous pendant que nous soignons chaque détail.</p>
+149|<h3>Éclat</h3><p>Repartez avec des ongles que vous ne cesserez d’admirer.</p>
+150|>09 — Avis<
+151|Adoré par nos <em>clientes</em></h2>
+152|</b> avis</span>
+153|>10 — Rendez-vous<
+154|Réservez votre <em>moment</em></h2>
+155|Tous les rendez-vous se prennent en ligne via Treatwell. Choisissez votre prestation, consultez les créneaux disponibles et réservez en quelques clics, de jour comme de nuit.
+156|<span>Réserver en ligne</span>
+157|<li><b>1</b>Choisissez votre prestation</li>
+158|<li><b>2</b>Sélectionnez un créneau libre</li>
+159|<li><b>3</b>C’est fait — à bientôt au studio</li>
+160|>11 — Horaires<
+161|Quand nous <em>trouver</em></h2>
+162|Heure de Rhodes <b>
+163|>12 — Nous trouver<
+164|>Venez nous rendre visite</h2>
+165|<h3>Adresse</h3>
+166|<h3>Contact</h3>
+167|aria-label="Contact et réservation"
+168|<span class="fab__label">Suivez-nous sur Instagram</span>
+169|<span class="fab__label">Nos produits</span>
+170|<span class="fab__label">Réserver en ligne</span>
+171|<span class="fab__label">Message sur WhatsApp</span>
+172|aria-label="Contactez-nous ou prenez rendez-vous"
+173|<span>Laissez-nous un avis</span>
+174|<p>Vous êtes venue chez MAG ? Nous serions ravies d’avoir votre avis.</p>
+175|<span>Écrire un avis Google</span>
+176|<span>Laisser un avis</span>
+177|Ongles · Sourcils · Cils · Lèvres · Pédicure ·
+178|Ongles, sourcils, cils &amp; maquillage semi-permanent au cœur de Rhodes.
+179|aria-label="Pied de page"
+180|<h3>Explorer</h3>
+181|<li><a href="#gallery">Nos réalisations</a></li>
+182|<li><a href="#reviews">Avis</a></li>
+183|<h3>Visite &amp; contact</h3>
+184|<h3>Horaires</h3>
+185|MAG Nails &amp; Beauty Shop · Rhodes</p>
+186|aria-label="Retour en haut"
+187|<title>Produits Ritzy Nails à Rhodes · Builder Gel, Base &amp; Vernis · MAG Nails</title>
+188|=
+189|=
+190|<meta property="og:title" content="Nos produits · MAG Nails &amp; Beauty Shop" />
+191|<a href="index.html" class="pnav__back">← Retour au site</a>
+192|>Boutique en ligne ↗</a>
+193|<p class="eyebrow reveal">Achat en ligne · Produits professionnels pour ongles</p>
+194|Nos <em>produits</em></h1>
+195|Les gels de construction, bases et vernis semi-permanents que nous utilisons chaque jour au studio. Touchez un produit pour le commander sur la boutique Ritzy Nails.
+196|aria-label="Filtrer les produits"
+197|aria-pressed="true">Tout <span
+198|aria-pressed="false">Builder gels <span
+199|aria-pressed="false">Bases <span
+200|aria-pressed="false">Vernis <span
+201|aria-pressed="false">Nail art <span
+202|Trouvez vos <em>favoris</em></h2>
+203|Découvrez toute la gamme Ritzy Nails, dans toutes les couleurs et tailles, sur la boutique en ligne.
+204|<span>Visiter la boutique</span>
+205|MAG Nails &amp; Beauty Shop · Rhodes</p>
+206|aria-label="Retour en haut"

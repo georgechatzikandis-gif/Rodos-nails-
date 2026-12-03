@@ -1,0 +1,36 @@
+{
+ "langLabel": "Taal",
+ "logoAlt": "Logo MAG Nails &amp; Beauty Shop",
+ "homeLabel": "MAG Nails startpagina",
+ "ui": {
+  "days": ["Maandag", "Dinsdag", "Woensdag", "Donderdag", "Vrijdag", "Zaterdag", "Zondag"],
+  "daysOn": ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"],
+  "closed": "Gesloten", "openNow": "Nu open", "closingSoon": "Sluit binnenkort", "closedNow": "Nu gesloten",
+  "todayUntil": "Vandaag tot {t}", "closesIn": "Sluit over {d}", "opens": "Opent {when} om {t}",
+  "today": "vandaag", "tomorrow": "morgen", "inDur": "over {d}", "todayBadge": "Vandaag",
+  "d": "d", "h": "u", "min": "min", "lessMin": "minder dan een minuut", "view": "Bekijk +", "viewLarger": "vergroten", "hello": "Hallo!"
+ },
+ "products": {
+  "shop": "Nu kopen", "shopAria": "Koop {n} in de webshop",
+  "types": ["Premium Builder Gel", "Builder Gel + Milky Top", "Base", "Gellak", "Ritzy LAC gellakset", "Handgeschilderde ontwerpen", "Builder Gel", "Ritzy LAC gellak"],
+  "text": [
+   "Een zachte aardbeiroze builder gel voor sterke, natuurlijk ogende nagels.",
+   "Melkwitte builder gel die makkelijk vormt, afgewerkt met Milky Top.",
+   "Een sterke, zelfnivellerende base in zacht balletroze.",
+   "Een rijk, glanzend klassiek rood voor elk seizoen.",
+   "Een zomercollectie Ritzy LAC gellakkleuren.",
+   "Handgeschilderde bloemen en bladgoud, gemaakt met Ritzy producten.",
+   "Lange, sterke amandel- en stiletto-vormen met Easy Shape builder gel.",
+   "De melkwitte Easy Shape afwerking van dichtbij.",
+   "Onze builder gels, klaar voor sterke, duurzame nagels.",
+   "Een romige rubber base in een natuurlijke roze tint.",
+   "Bekijk de textuur: dik genoeg om op te bouwen, soepel aan te brengen.",
+   "Fonkelende glitterkleuren van bes en pruim tot diep blauw en groen.",
+   "Galaxy glitterkleuren 316, 319 en 320 met een diepe, glinsterende finish.",
+   "Een frisse pastelmint.",
+   "Een zacht snoeproze.",
+   "Een fonkelende oceaanblauwe glitter.",
+   "Een melkachtige nude voor verzorgde nagels elke dag."
+  ]
+ }
+}

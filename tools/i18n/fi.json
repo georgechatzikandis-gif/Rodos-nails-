@@ -1,0 +1,36 @@
+{
+ "langLabel": "Kieli",
+ "logoAlt": "MAG Nails &amp; Beauty Shop -logo",
+ "homeLabel": "MAG Nails etusivu",
+ "ui": {
+  "days": ["Maanantai", "Tiistai", "Keskiviikko", "Torstai", "Perjantai", "Lauantai", "Sunnuntai"],
+  "daysOn": ["maanantaina", "tiistaina", "keskiviikkona", "torstaina", "perjantaina", "lauantaina", "sunnuntaina"],
+  "closed": "Suljettu", "openNow": "Avoinna nyt", "closingSoon": "Sulkeutuu pian", "closedNow": "Suljettu nyt",
+  "todayUntil": "Tänään klo {t} asti", "closesIn": "Sulkeutuu {d} kuluttua", "opens": "Avautuu {when} klo {t}",
+  "today": "tänään", "tomorrow": "huomenna", "inDur": "{d} kuluttua", "todayBadge": "Tänään",
+  "d": "pv", "h": "h", "min": "min", "lessMin": "alle minuutin", "view": "Katso +", "viewLarger": "suurenna", "hello": "Hei!"
+ },
+ "products": {
+  "shop": "Osta", "shopAria": "Osta {n} verkkokaupasta",
+  "types": ["Premium Builder Gel", "Builder Gel + Milky Top", "Pohjalakka", "Geelilakka", "Ritzy LAC -lakkasetti", "Käsin maalatut kuviot", "Rakennegeeli", "Ritzy LAC -geelilakka"],
+  "text": [
+   "Pehmeä mansikanpunainen rakennegeeli vahvoille, luonnollisen näköisille kynsille.",
+   "Maidonvalkoinen rakennegeeli, joka muotoutuu helposti, viimeistelynä Milky Top.",
+   "Vahva, itsestään tasoittuva pohja pehmeän ballerinanpunaisena.",
+   "Täyteläinen, kiiltävä klassinen punainen joka vuodenaikaan.",
+   "Kesäinen kokoelma Ritzy LAC -geelilakkasävyjä.",
+   "Käsin maalattuja kukkia ja lehtikultaa, tehty Ritzy-tuotteilla.",
+   "Pitkät, vahvat manteli- ja stiletto-muodot Easy Shape -rakennegeelillä.",
+   "Maidonvalkoinen Easy Shape -viimeistely läheltä.",
+   "Rakennegeelimme vahvoille ja kestäville kynsille.",
+   "Kermainen rubber base luonnollisen roosassa sävyssä.",
+   "Katso koostumus: tarpeeksi paksu rakentamiseen, helppo levittää.",
+   "Säihkyvät glitterit marjan ja luumun sävyistä syvään siniseen ja vihreään.",
+   "Galaxy-glitterisävyt 316, 319 ja 320 syvällä, hohtavalla viimeistelyllä.",
+   "Raikas pastellinen mintunvihreä.",
+   "Pehmeä karkkiroosa.",
+   "Säihkyvä merensininen glitter.",
+   "Maitomainen nude siisteille arkikynsille."
+  ]
+ }
+}

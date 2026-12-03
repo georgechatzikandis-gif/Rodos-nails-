@@ -1,0 +1,36 @@
+{
+ "langLabel": "Langue",
+ "logoAlt": "Logo MAG Nails &amp; Beauty Shop",
+ "homeLabel": "Accueil MAG Nails",
+ "ui": {
+  "days": ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"],
+  "daysOn": ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"],
+  "closed": "Fermé", "openNow": "Ouvert", "closingSoon": "Ferme bientôt", "closedNow": "Fermé",
+  "todayUntil": "Aujourd’hui jusqu’à {t}", "closesIn": "Ferme dans {d}", "opens": "Ouvre {when} à {t}",
+  "today": "aujourd’hui", "tomorrow": "demain", "inDur": "dans {d}", "todayBadge": "Aujourd’hui",
+  "d": "j", "h": "h", "min": "min", "lessMin": "moins d’une minute", "view": "Voir +", "viewLarger": "agrandir", "hello": "Bonjour !"
+ },
+ "products": {
+  "shop": "Acheter", "shopAria": "Acheter {n} sur la boutique en ligne",
+  "types": ["Premium Builder Gel", "Builder Gel + Milky Top", "Base", "Vernis semi-permanent", "Coffret Ritzy LAC", "Motifs peints à la main", "Builder Gel", "Vernis Ritzy LAC"],
+  "text": [
+   "Un gel de construction rose fraise tout doux pour des ongles solides et naturels.",
+   "Gel de construction blanc laiteux facile à modeler, finition Milky Top.",
+   "Une base solide et autonivelante dans un rose ballerine délicat.",
+   "Un rouge classique, intense et brillant, pour toutes les saisons.",
+   "Une collection d’été de teintes Ritzy LAC.",
+   "Fleurs peintes à la main et feuille d’or, réalisées avec les produits Ritzy.",
+   "Des formes amande et stiletto longues et solides avec le gel Easy Shape.",
+   "La finition blanc laiteux Easy Shape, de près.",
+   "Nos gels de construction, pour des ongles solides et durables.",
+   "Une rubber base crémeuse dans un ton rose naturel.",
+   "Voyez la texture : assez épaisse pour construire, facile à appliquer.",
+   "Des paillettes scintillantes, du rouge baie au prune jusqu’au bleu et vert profonds.",
+   "Teintes pailletées Galaxy 316, 319 et 320 au fini profond et chatoyant.",
+   "Une teinte menthe pastel toute fraîche.",
+   "Un rose bonbon tout doux.",
+   "Des paillettes bleu océan scintillantes.",
+   "Un nude laiteux pour des ongles nets au quotidien."
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+001|<title>MAG Nails Rhodos · Nagelstudio, Maniküre &amp; Permanent Make-up</title>
+002|content="Nagelstudio in Rhodos-Stadt, Griechenland. Maniküre, Shellac, Rubber Base, Nail Art, Pediküre, Powder Brows, Lip Blush, Wimpernlifting &amp; Brow Lamination. 5/5 bewertet. Online buchen."
+003|<meta property="og:title" content="MAG Nails &amp; Beauty Shop · Nagelstudio auf Rhodos" />
+004|<meta name="geo.placename" content="Rhodos" />
+005|"description": "Nagel- und Kosmetikstudio auf Rhodos, Griechenland: Maniküre, Shellac, Rubber Base, Nail Art, Pediküre, Permanent Make-up für Augenbrauen und Lippen, Wimpernlifting und Brow Lamination."
+006|=
+007|<p class="eyebrow hero__eyebrow">Nagel- &amp; Kosmetikstudio · Rhodos</p>
+008|Präzise Maniküre, makelloses Gel und handgemalte Nail Art in einem ruhigen, modernen Studio im Herzen von Rhodos.
+009|<p class="eyebrow reveal">FAQ · Nagelstudio auf Rhodos</p>
+010|Häufig gestellte <em>Fragen</em></h2>
+011|<li><a href="#faq">FAQ</a></li>
+012|Wo befindet sich MAG Nails auf Rhodos?
+013|MAG Nails and Beauty Shop ist ein Nagel- und Kosmetikstudio in der Alexandrou Papadiamanti 4 in Rhodos-Stadt auf der Insel Rhodos, Griechenland.
+014|Welche Nagel- und Beauty-Behandlungen bieten Sie auf Rhodos an?
+015|Maniküre, Shellac und Rubber Base, Nagelverstärkung mit Gel und Acrygel, Nail Art, Pediküre und Fußbehandlungen, Permanent Make-up für Augenbrauen (Powder Brows), Lip Blush, Wimpernlifting mit Färben, Brow Lamination und Waxing.
+016|Wie buche ich einen Nageltermin auf Rhodos?
+017|Buchen Sie online über Treatwell, jederzeit, Tag und Nacht. Sie können uns auch unter +30 22410 69344 anrufen oder eine WhatsApp-Nachricht an +30 6955 36 9825 senden.
+018|Bieten Sie Permanent Make-up für Augenbrauen und Lippen auf Rhodos an?
+019|Ja. Jede Permanent-Augenbraue wird individuell für Ihr Gesicht entworfen. Wir bieten Powder Brows, das Überdecken alter Augenbrauen-Tattoos und Lip Blush an, mit einer Nachbehandlung nach der Heilung.
+020|Bieten Sie Pediküre und Behandlungen für rissige Fersen an?
+021|Ja. Unsere Pediküre-Behandlung entfernt trockene Haut und rissige Fersen und hinterlässt weiche, gepflegte Füße. Wir behandeln auch eingewachsene Nägel, Hornhaut, Hühneraugen und verdickte Nägel.
+022|Wie sind Ihre Öffnungszeiten?
+023|Montag bis Donnerstag 09:00 bis 20:00, Freitag 12:00 bis 20:00, Samstag 09:00 bis 17:00. Sonntag geschlossen.
+024|content="Nägel, Pediküre, Permanent Make-up, Wimpern und Lippen auf Rhodos. Online buchen."
+025|=
+026|=
+027|>Produkte</a>
+028|>Leistungen</a>
+029|>Galerie</a>
+030|<a href="#pedicure">Pediküre</a>
+031|<a href="#brows">Augenbrauen</a>
+032|<a href="#lashes">Wimpern</a>
+033|<a href="#lips">Lippen</a>
+034|<a href="#about">Über uns</a>
+035|<a href="#hours">Zeiten</a>
+036|<a href="#visit">Kontakt</a>
+037|>Buchen</a>
+038|aria-label="Menü öffnen"
+039|aria-label="Ein Blick in das MAG Nails Studio"
+040|aria-label="Nach unten scrollen"
+041|<span class="scroll-down__text">Scrollen</span>
+042|<p class="eyebrow reveal">Ritzy Nails · Shop</p>
+043|Entdecken Sie unsere <em>Produkte</em></h2>
+044|Builder Gele, Bases und Gellacke: dieselben professionellen Produkte, die wir im Studio verwenden, jetzt auch für Sie.
+045|<span>Unsere Produkte</span>
+046|>Zum E-Shop ↗</a>
+047|Details, die für Sie <em>sprechen</em>.</h1>
+048|>Online buchen</a>
+049|>Leistungen ansehen</a>
+050|>Unsere Produkte</a>
+051|aria-label="Jetzt bei Treatwell buchen"
+052|lengthAdjust="spacing">JETZT BUCHEN · NAILS &amp; BEAUTY · JETZT BUCHEN · NAILS &amp; BEAUTY ·</textPath>
+053|<span>Maniküre</span><i>✦</i><span>Pediküre</span><i>✦</i><span>Gellack</span><i>✦</i><span>Nail Art</span><i>✦</i><span>Brauen &amp; Wimpern</span><i>✦</i><span>Waxing</span><i>✦</i>
+054|>01 — Leistungen<
+055|>Unsere Leistungen</h2>
+056|data-tab="nails">Nägel</button>
+057|data-tab="feet">Pediküre</button>
+058|data-tab="beauty">Beauty</button>
+059|>Buchen →</a>
+060|<h3>Maniküre</h3><p>Formen, Nagelhautpflege &amp; Lack</p>
+061|<h3>Rubber Base</h3><p>Starke, flexible Basis für Naturnägel, die lange hält</p>
+062|<h3>Verstärkung mit Gel &amp; Acrygel</h3><p>Extra Stabilität für Ihre Naturnägel</p>
+063|<h3>Nail Art</h3><p>French, Ombré und individuelle Designs</p>
+064|<h3>Herrenmaniküre</h3><p>Sauber, gepflegt und natürlich</p>
+065|<h3>Entfernen von Nägeln &amp; Gel</h3><p>Schonendes Entfernen, das den Naturnagel schützt</p>
+066|<h3>Pediküre mit Lack</h3><p>Komplette Fußpflege mit Ihrer Wunschfarbe</p>
+067|<h3>Pediküre-Behandlung</h3><p>Intensive Pflege für trockene Haut und rissige Fersen</p>
+068|<h3>Fußbehandlungen</h3><p>Eingewachsene Nägel, Hornhaut, Hühneraugen, verdickte &amp; Problemnägel</p>
+069|<h3>Permanent Make-up Brauen (Powder Brows)</h3><p>Individuell für Ihr Gesicht entworfen</p>
+070|<h3>Überdecken alter Brauen-Tattoos</h3><p>Ein frischer, natürlicher Look über einem alten Tattoo</p>
+071|<h3>Permanent Make-up Lippen</h3><p>Lip Blush und Aquarell Lips, sanfte natürliche Farbe</p>
+072|<h3>Augenbrauen formen</h3><p>Mit Wachs, Pinzette oder Fadentechnik</p>
+073|<h3>Brow Lamination</h3><p>Vollere, gebürstete, definierte Brauen</p>
+074|<h3>Augenbrauen färben</h3><p>Farbe und Definition für Ihre Brauen</p>
+075|<h3>Wimpernlifting &amp; Färben</h3><p>Natürlicher Schwung und Farbe für Ihre eigenen Wimpern</p>
+076|<h3>Gesichtswaxing</h3><p>Oberlippe und Gesicht</p>
+077|>02 — Unsere Arbeiten<
+078|Gemacht bei <em>MAG</em></h2>
+079|Echte Nägel aus unserem Studio. Tippen Sie auf ein Foto oder Video, um es aus der Nähe zu sehen.
+080|>03 — Pediküre<
+081|Mit <em>zarten</em> Füßen</h2>
+082|<p class="eyebrow reveal">Vorher &amp; nachher</p>
+083|Von trockenen, rissigen Fersen zu weichen, gesunden Füßen
+084|Unsere Pediküre pflegt den ganzen Fuß: Trockene Haut und rissige Fersen werden sanft entfernt, die Haut geglättet und mit Feuchtigkeit versorgt, und Ihre Nägel werden geformt und mit Ihrer Lieblingsfarbe lackiert.
+085|Ziehen Sie den Regler auf dem Foto, um den Unterschied zu sehen
+086|alt="Nach der Pediküre: glatte, gesunde Fersen"
+087|alt="Vor der Pediküre: trockene, rissige Fersen"
+088|aria-hidden="true">Vorher</span>
+089|aria-hidden="true">Nachher</span>
+090|aria-label="Vorher und nachher vergleichen: nach links ziehen, um mehr vom Ergebnis zu sehen"
+091|>04 — Augenbrauen<
+092|Brauen, für Sie <em>entworfen</em></h2>
+093|aria-label="Kundin mit ihren neuen Permanent-Augenbrauen"
+094|<p class="eyebrow reveal">Permanent Make-up</p>
+095|Permanent-Augenbrauen, von Grund auf gezeichnet
+096|Jede Permanent-Augenbraue beginnt mit einem Entwurf. Wir messen und zeichnen die Form zuerst auf Ihr Gesicht, stimmen sie gemeinsam ab und beginnen erst dann, damit das Ergebnis zu Ihren Zügen passt und natürlich aussieht.
+097|<h4>Entwurf</h4><p>Die Form wird vermessen und passend zu Ihrem Gesicht gezeichnet.</p>
+098|<h4>Tattoo</h4><p>Sanfte Powder Brows oder das Überdecken eines alten Tattoos.</p>
+099|<h4>Nachbehandlung</h4><p>Nach der Heilung perfektionieren wir das Ergebnis.</p>
+100|aria-label="Ergebnisse filtern"
+101|aria-pressed="true">Alle <span
+102|aria-pressed="false">Vorher &amp; nachher <span
+103|>05 — Wimpern<
+104|Wimpern mit <em>Schwung</em></h2>
+105|<p class="eyebrow reveal">Wimpernlifting &amp; Brauenpflege</p>
+106|Ihre eigenen Wimpern, wunderschön geliftet
+107|Keine Extensions, kein Kleber: Ein Wimpernlifting gibt Ihren Naturwimpern Schwung und öffnet den Blick, die Färbung verleiht ihnen Tiefe. Kombinieren Sie es mit Brow Lamination oder Brauenformen für einen frischen, gepflegten Look, der wochenlang hält.
+108|<h4>Wimpernlifting &amp; Färben</h4><p>Natürlicher Schwung und dunklere Farbe für Ihre eigenen Wimpern.</p>
+109|<h4>Brow Lamination</h4><p>Gebürstete, vollere und perfekt fixierte Brauen.</p>
+110|<h4>Brauen formen &amp; färben</h4><p>Saubere Form und Farbe, die Ihre Augen umrahmen.</p>
+111|Schön aufwachen · mühelos natürlich bleiben
+112|aria-label="Wimpernlifting und Färben, vorher und nachher"
+113|aria-label="Wimpern-Ergebnisse filtern"
+114|aria-pressed="false">Brow Lamination <span
+115|>06 — Lippen<
+116|Lippen, <em>sanft</em> betont</h2>
+117|<p class="eyebrow reveal">Permanent Make-up</p>
+118|>Permanent Make-up für die Lippen</h3>
+119|Sanfte, natürlich wirkende Farbe und Kontur für Ihre Lippen. Wir wählen den Farbton gemeinsam und passen die Form an Ihr Gesicht an, damit Ihre Lippen jeden Tag frisch aussehen, ganz ohne Lippenstift.
+120|<h4>Farbe</h4><p>Wir wählen den passenden Ton, von zartem Rosé bis tiefem Rot.</p>
+121|<h4>Form</h4><p>Die Lippenkontur wird entworfen und die Farbe sanft eingebracht.</p>
+122|<h4>Heilung &amp; Auffrischung</h4><p>Die Farbe wird beim Heilen weicher und kann später aufgefrischt werden.</p>
+123|Lip Blush · Aquarell Lips · Farbauffrischung
+124|aria-label="Nahaufnahme von Permanent Make-up an den Lippen"
+125|aria-label="Lippen-Ergebnisse filtern"
+126|aria-pressed="false">Abgeheilte Ergebnisse <span
+127|aria-label="Unsere Arbeiten" hidden
+128|aria-label="Schließen"
+129|aria-label="Zurück"
+130|aria-label="Weiter"
+131|aria-label="Onlineshop"
+132|<p class="eyebrow reveal">Online einkaufen</p>
+133|Die Produkte, die wir <em>lieben</em>, jetzt für Sie</h2>
+134|Gellacke, Builder Bases und Nagelpflege von Ritzy Nails, dieselben Produkte, die wir im Studio verwenden. Online bestellen und liefern lassen.
+135|<span>Zum E-Shop</span>
+136|alt="Eine MAG Nails Nageldesignerin bei einer Gel-Maniküre im Studio"
+137|>07 — Das Studio<
+138|Klare Linien. <em>Sorgfältige</em> Hände.</h2>
+139|Bei MAG Nails &amp; Beauty Shop glauben wir, dass schöne Nägel in den Details liegen: die perfekte Form, eine saubere Nagelhautlinie und Farbe, die hält. Jeder Termin beginnt mit einer Beratung, damit Sie genau das bekommen, was Sie sich wünschen.
+140|Sterilisierte Instrumente für jede Kundin
+141|Premium-Marken für Gel &amp; Lack
+142|Individuelle Nail Art auf Wunsch
+143|Entspannte, freundliche Atmosphäre
+144|>08 — Ihr Besuch<
+145|>So funktioniert es</h2>
+146|<h3>Buchen</h3><p>Wählen Sie eine Leistung und eine passende Uhrzeit.</p>
+147|<h3>Beraten</h3><p>Wir besprechen gemeinsam Form, Länge und Farbe.</p>
+148|<h3>Entspannen</h3><p>Lehnen Sie sich zurück, während wir uns um die Details kümmern.</p>
+149|<h3>Strahlen</h3><p>Gehen Sie mit Nägeln, die Sie immer wieder ansehen werden.</p>
+150|>09 — Bewertungen<
+151|Geliebt von unseren <em>Kundinnen</em></h2>
+152|</b> Bewertungen</span>
+153|>10 — Termine<
+154|Buchen Sie Ihren <em>Moment</em></h2>
+155|Alle Termine werden online über Treatwell gebucht. Wählen Sie Ihre Leistung, sehen Sie die freien Zeiten und buchen Sie mit wenigen Klicks, Tag und Nacht.
+156|<span>Online buchen</span>
+157|<li><b>1</b>Leistung wählen</li>
+158|<li><b>2</b>Freien Termin auswählen</li>
+159|<li><b>3</b>Fertig — bis bald im Studio</li>
+160|>11 — Öffnungszeiten<
+161|Wann Sie uns <em>finden</em></h2>
+162|Uhrzeit Rhodos <b>
+163|>12 — Kontakt<
+164|>Besuchen Sie uns</h2>
+165|<h3>Adresse</h3>
+166|<h3>Kontakt</h3>
+167|aria-label="Kontakt und Buchung"
+168|<span class="fab__label">Folgen Sie uns auf Instagram</span>
+169|<span class="fab__label">Unsere Produkte</span>
+170|<span class="fab__label">Online buchen</span>
+171|<span class="fab__label">Nachricht per WhatsApp</span>
+172|aria-label="Kontaktieren Sie uns oder buchen Sie einen Termin"
+173|<span>Bewerten Sie uns</span>
+174|<p>Waren Sie schon bei MAG? Wir freuen uns auf Ihre Meinung.</p>
+175|<span>Google-Bewertung schreiben</span>
+176|<span>Bewertung schreiben</span>
+177|Nägel · Brauen · Wimpern · Lippen · Pediküre ·
+178|Nägel, Brauen, Wimpern &amp; Permanent Make-up im Herzen von Rhodos.
+179|aria-label="Fußzeile"
+180|<h3>Entdecken</h3>
+181|<li><a href="#gallery">Unsere Arbeiten</a></li>
+182|<li><a href="#reviews">Bewertungen</a></li>
+183|<h3>Besuch &amp; Kontakt</h3>
+184|<h3>Öffnungszeiten</h3>
+185|MAG Nails &amp; Beauty Shop · Rhodos</p>
+186|aria-label="Nach oben"
+187|<title>Ritzy Nails Produkte auf Rhodos · Builder Gel, Base &amp; Gellack · MAG Nails</title>
+188|=
+189|=
+190|<meta property="og:title" content="Unsere Produkte · MAG Nails &amp; Beauty Shop" />
+191|<a href="index.html" class="pnav__back">← Zurück zur Website</a>
+192|>Zum E-Shop ↗</a>
+193|<p class="eyebrow reveal">Online einkaufen · Professionelle Nagelprodukte</p>
+194|Unsere <em>Produkte</em></h1>
+195|Die Builder Gele, Bases und Gellacke, die wir täglich im Studio verwenden. Tippen Sie auf ein Produkt, um es im Ritzy Nails E-Shop zu bestellen.
+196|aria-label="Produkte filtern"
+197|aria-pressed="true">Alle <span
+198|aria-pressed="false">Builder Gele <span
+199|aria-pressed="false">Bases <span
+200|aria-pressed="false">Gellacke <span
+201|aria-pressed="false">Nail Art <span
+202|Finden Sie Ihre <em>Favoriten</em></h2>
+203|Entdecken Sie das gesamte Ritzy Nails Sortiment in allen Farben und Größen im Onlineshop.
+204|<span>Zum E-Shop</span>
+205|MAG Nails &amp; Beauty Shop · Rhodos</p>
+206|aria-label="Nach oben"

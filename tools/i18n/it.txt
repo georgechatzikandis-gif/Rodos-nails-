@@ -1,0 +1,206 @@
+001|<title>MAG Nails Rodi · Centro Unghie, Manicure &amp; Trucco Permanente</title>
+002|content="Centro unghie a Rodi, Grecia. Manicure, semipermanente, rubber base, nail art, pedicure, sopracciglia permanenti, lip blush, laminazione ciglia &amp; brow lamination. Valutazione 5/5. Prenota online."
+003|<meta property="og:title" content="MAG Nails &amp; Beauty Shop · Centro unghie a Rodi" />
+004|<meta name="geo.placename" content="Rodi" />
+005|"description": "Centro unghie ed estetica a Rodi, Grecia: manicure, semipermanente, rubber base, nail art, pedicure, trucco permanente di sopracciglia e labbra, laminazione ciglia e brow lamination."
+006|=
+007|<p class="eyebrow hero__eyebrow">Centro unghie &amp; estetica · Rodi</p>
+008|Manicure di precisione, gel impeccabile e nail art dipinta a mano in uno studio calmo e moderno, nel cuore di Rodi.
+009|<p class="eyebrow reveal">FAQ · Centro unghie a Rodi</p>
+010|Domande <em>frequenti</em></h2>
+011|<li><a href="#faq">FAQ</a></li>
+012|Dove si trova MAG Nails a Rodi?
+013|MAG Nails and Beauty Shop è un centro unghie ed estetica in Alexandrou Papadiamanti 4, nella città di Rodi, sull’isola di Rodi, in Grecia.
+014|Quali trattamenti per unghie e bellezza offrite a Rodi?
+015|Manicure, semipermanente e rubber base, ricostruzione e rinforzo con gel e acrygel, nail art, pedicure e trattamenti dei piedi, sopracciglia permanenti (powder brows), trucco semipermanente delle labbra, laminazione e tinta ciglia, brow lamination e ceretta.
+016|Come prenoto un appuntamento per le unghie a Rodi?
+017|Prenota online tramite Treatwell in qualsiasi momento, giorno e notte. Puoi anche chiamare il +30 22410 69344 o inviare un messaggio WhatsApp al +30 6955 36 9825.
+018|Fate trucco permanente per sopracciglia e labbra a Rodi?
+019|Sì. Ogni sopracciglio permanente viene disegnato su misura per il tuo viso. Offriamo powder brows, copertura di vecchi tatuaggi delle sopracciglia e lip blush semipermanente, con un ritocco dopo la guarigione.
+020|Fate pedicure e trattamenti per talloni screpolati?
+021|Sì. Il nostro trattamento pedicure rimuove la pelle secca e i talloni screpolati e lascia i piedi morbidi e idratati. Trattiamo anche unghie incarnite, calli, duroni e unghie ispessite.
+022|Quali sono gli orari di apertura?
+023|Da lunedì a giovedì 09:00–20:00, venerdì 12:00–20:00, sabato 09:00–17:00. Domenica chiuso.
+024|content="Unghie, pedicure, sopracciglia permanenti, ciglia e labbra a Rodi. Prenota online."
+025|=
+026|=
+027|>Prodotti</a>
+028|>Servizi</a>
+029|>Galleria</a>
+030|<a href="#pedicure">Pedicure</a>
+031|<a href="#brows">Sopracciglia</a>
+032|<a href="#lashes">Ciglia</a>
+033|<a href="#lips">Labbra</a>
+034|<a href="#about">Chi siamo</a>
+035|<a href="#hours">Orari</a>
+036|<a href="#visit">Contatti</a>
+037|>Prenota</a>
+038|aria-label="Apri il menu"
+039|aria-label="Uno sguardo all’interno dello studio MAG Nails"
+040|aria-label="Scorri verso il basso"
+041|<span class="scroll-down__text">Scorri</span>
+042|<p class="eyebrow reveal">Ritzy Nails · Shop</p>
+043|Scopri i nostri <em>prodotti</em></h2>
+044|Builder gel, basi e smalti semipermanenti: gli stessi prodotti professionali che usiamo in studio, ora disponibili anche per te.
+045|<span>Scopri i prodotti</span>
+046|>Vai all’e-shop ↗</a>
+047|Dettagli che <em>parlano</em> di te.</h1>
+048|>Prenota online</a>
+049|>Vedi i servizi</a>
+050|>I nostri prodotti</a>
+051|aria-label="Prenota ora su Treatwell"
+052|lengthAdjust="spacing">PRENOTA ORA · NAILS &amp; BEAUTY · PRENOTA ORA · NAILS &amp; BEAUTY ·</textPath>
+053|<span>Manicure</span><i>✦</i><span>Pedicure</span><i>✦</i><span>Semipermanente</span><i>✦</i><span>Nail Art</span><i>✦</i><span>Sopracciglia &amp; Ciglia</span><i>✦</i><span>Ceretta</span><i>✦</i>
+054|>01 — Servizi<
+055|>I nostri servizi</h2>
+056|data-tab="nails">Unghie</button>
+057|data-tab="feet">Pedicure</button>
+058|data-tab="beauty">Bellezza</button>
+059|>Prenota →</a>
+060|<h3>Manicure</h3><p>Forma, cura delle cuticole &amp; smalto</p>
+061|<h3>Rubber Base</h3><p>Base forte e flessibile per unghie naturali che dura a lungo</p>
+062|<h3>Rinforzo Gel &amp; Acrygel</h3><p>Più resistenza per le tue unghie naturali</p>
+063|<h3>Nail Art</h3><p>French, ombré e design personalizzati</p>
+064|<h3>Manicure Uomo</h3><p>Pulita, curata e naturale</p>
+065|<h3>Rimozione Unghie &amp; Gel</h3><p>Rimozione delicata che protegge l’unghia naturale</p>
+066|<h3>Pedicure con smalto</h3><p>Cura completa del piede con il colore che preferisci</p>
+067|<h3>Pedicure curativo</h3><p>Cura profonda per pelle secca e talloni screpolati</p>
+068|<h3>Trattamenti dei piedi</h3><p>Unghie incarnite, calli, duroni, unghie ispessite &amp; problematiche</p>
+069|<h3>Sopracciglia permanenti (Powder Brows)</h3><p>Disegnate su misura per il tuo viso</p>
+070|<h3>Copertura tatuaggio sopracciglia</h3><p>Un look fresco e naturale su un vecchio tatuaggio</p>
+071|<h3>Trucco semipermanente labbra</h3><p>Lip blush e aquarelle lips, colore morbido e naturale</p>
+072|<h3>Modellatura sopracciglia</h3><p>Con cera, pinzetta o filo</p>
+073|<h3>Brow Lamination</h3><p>Sopracciglia più piene, pettinate e definite</p>
+074|<h3>Tinta sopracciglia</h3><p>Colore e definizione per le tue sopracciglia</p>
+075|<h3>Laminazione &amp; tinta ciglia</h3><p>Una curva naturale e colore per le tue ciglia</p>
+076|<h3>Ceretta viso</h3><p>Labbro superiore e viso</p>
+077|>02 — I nostri lavori<
+078|Fatto da <em>MAG</em></h2>
+079|Unghie vere dal nostro studio. Tocca una foto o un video per vederlo da vicino.
+080|>03 — Pedicure<
+081|Passi <em>leggeri</em></h2>
+082|<p class="eyebrow reveal">Prima &amp; dopo</p>
+083|Da talloni secchi e screpolati a piedi morbidi e sani
+084|La nostra pedicure si prende cura di tutto il piede: pelle secca e talloni screpolati vengono rimossi delicatamente, la pelle viene levigata e idratata e le unghie vengono modellate e rifinite con il tuo colore preferito.
+085|Trascina la barra sulla foto per vedere la differenza
+086|alt="Dopo la pedicure: talloni lisci e sani"
+087|alt="Prima della pedicure: talloni secchi e screpolati"
+088|aria-hidden="true">Prima</span>
+089|aria-hidden="true">Dopo</span>
+090|aria-label="Confronta prima e dopo: trascina a sinistra per vedere di più il risultato"
+091|>04 — Sopracciglia<
+092|Sopracciglia <em>disegnate</em> per te</h2>
+093|aria-label="Cliente che mostra le sue nuove sopracciglia permanenti"
+094|<p class="eyebrow reveal">Trucco permanente</p>
+095|Sopracciglia permanenti, disegnate da zero
+096|Ogni sopracciglio permanente nasce da un disegno. Misuriamo e disegniamo prima la forma sul tuo viso, la approviamo insieme e solo allora iniziamo, così il risultato si adatta ai tuoi lineamenti ed è naturale.
+097|<h4>Disegno</h4><p>La forma viene misurata e disegnata sul tuo viso.</p>
+098|<h4>Tatuaggio</h4><p>Powder brows morbide o copertura di un vecchio tatuaggio.</p>
+099|<h4>Ritocco</h4><p>Dopo la guarigione perfezioniamo il risultato finale.</p>
+100|aria-label="Filtra i risultati"
+101|aria-pressed="true">Tutti <span
+102|aria-pressed="false">Prima &amp; dopo <span
+103|>05 — Ciglia<
+104|Ciglia che ti <em>valorizzano</em></h2>
+105|<p class="eyebrow reveal">Laminazione ciglia &amp; cura delle sopracciglia</p>
+106|Le tue ciglia, splendidamente sollevate
+107|Niente extension, niente colla: la laminazione incurva e apre le tue ciglia naturali e la tinta dona intensità. Abbinala alla brow lamination o alla modellatura delle sopracciglia per un look fresco e curato che dura settimane.
+108|<h4>Laminazione &amp; tinta</h4><p>Una curva naturale e un colore più intenso per le tue ciglia.</p>
+109|<h4>Brow lamination</h4><p>Sopracciglia pettinate, più piene e perfettamente fissate.</p>
+110|<h4>Modellatura &amp; tinta sopracciglia</h4><p>Forma pulita e colore che incorniciano lo sguardo.</p>
+111|Svegliati bella · resta naturale senza sforzo
+112|aria-label="Laminazione e tinta ciglia, prima e dopo"
+113|aria-label="Filtra i risultati delle ciglia"
+114|aria-pressed="false">Brow lamination <span
+115|>06 — Labbra<
+116|Labbra <em>delicatamente</em> definite</h2>
+117|<p class="eyebrow reveal">Trucco semipermanente</p>
+118|>Trucco semipermanente delle labbra</h3>
+119|Colore morbido e naturale e contorno definito per le tue labbra. Scegliamo insieme la tonalità e la forma più adatta al tuo viso, per labbra fresche ogni giorno, senza rossetto.
+120|<h4>Colore</h4><p>Scegliamo la tonalità giusta per te, dal rosa tenue al rosso intenso.</p>
+121|<h4>Forma</h4><p>Il contorno viene disegnato e il colore applicato con delicatezza.</p>
+122|<h4>Guarigione &amp; ritocco</h4><p>Il colore si ammorbidisce guarendo e può essere ravvivato in seguito.</p>
+123|Lip blush · aquarelle lips · ravvivatura del colore
+124|aria-label="Primo piano del colore semipermanente delle labbra"
+125|aria-label="Filtra i risultati delle labbra"
+126|aria-pressed="false">Risultati guariti <span
+127|aria-label="I nostri lavori" hidden
+128|aria-label="Chiudi"
+129|aria-label="Precedente"
+130|aria-label="Successivo"
+131|aria-label="Negozio online"
+132|<p class="eyebrow reveal">Acquista online</p>
+133|I prodotti che <em>amiamo</em>, ora per te</h2>
+134|Smalti semipermanenti, basi builder e cura delle unghie Ritzy Nails, gli stessi prodotti che usiamo in studio. Ordina online e ricevili a casa.
+135|<span>Visita l’e-shop</span>
+136|alt="Una onicotecnica di MAG Nails mentre esegue una manicure in gel nello studio"
+137|>07 — Lo studio<
+138|Linee pulite. Mani <em>attente</em>.</h2>
+139|Da MAG Nails &amp; Beauty Shop crediamo che le unghie belle siano fatte di dettagli: la forma perfetta, cuticole pulite e un colore che dura. Ogni appuntamento inizia con una consulenza, così esci con esattamente ciò che desideravi.
+140|Strumenti sterilizzati per ogni cliente
+141|Marchi premium di gel &amp; smalti
+142|Nail art personalizzata su richiesta
+143|Atmosfera rilassata e accogliente
+144|>08 — La tua visita<
+145|>Come funziona</h2>
+146|<h3>Prenota</h3><p>Scegli un servizio e un orario che ti va bene.</p>
+147|<h3>Consulenza</h3><p>Decidiamo insieme forma, lunghezza e colore.</p>
+148|<h3>Relax</h3><p>Rilassati mentre ci occupiamo dei dettagli.</p>
+149|<h3>Splendi</h3><p>Esci con unghie che non smetterai di guardare.</p>
+150|>09 — Recensioni<
+151|Amato dalle nostre <em>clienti</em></h2>
+152|</b> recensioni</span>
+153|>10 — Appuntamenti<
+154|Prenota il tuo <em>momento</em></h2>
+155|Tutti gli appuntamenti si prenotano online tramite Treatwell. Scegli il servizio, guarda gli orari disponibili e prenota in pochi clic, giorno e notte.
+156|<span>Prenota online</span>
+157|<li><b>1</b>Scegli il servizio</li>
+158|<li><b>2</b>Scegli un orario libero</li>
+159|<li><b>3</b>Fatto — ci vediamo in studio</li>
+160|>11 — Orari<
+161|Quando <em>trovarci</em></h2>
+162|Ora di Rodi <b>
+163|>12 — Dove siamo<
+164|>Vieni a trovarci</h2>
+165|<h3>Indirizzo</h3>
+166|<h3>Contatti</h3>
+167|aria-label="Contatti e prenotazioni"
+168|<span class="fab__label">Seguici su Instagram</span>
+169|<span class="fab__label">I nostri prodotti</span>
+170|<span class="fab__label">Prenota online</span>
+171|<span class="fab__label">Messaggio su WhatsApp</span>
+172|aria-label="Contattaci o prenota un appuntamento"
+173|<span>Lasciaci una recensione</span>
+174|<p>Sei stata da MAG? Ci farebbe piacere sapere cosa ne pensi.</p>
+175|<span>Scrivi una recensione su Google</span>
+176|<span>Lascia una recensione</span>
+177|Unghie · Sopracciglia · Ciglia · Labbra · Pedicure ·
+178|Unghie, sopracciglia, ciglia &amp; trucco semipermanente nel cuore di Rodi.
+179|aria-label="Piè di pagina"
+180|<h3>Esplora</h3>
+181|<li><a href="#gallery">I nostri lavori</a></li>
+182|<li><a href="#reviews">Recensioni</a></li>
+183|<h3>Visita &amp; contatti</h3>
+184|<h3>Orari di apertura</h3>
+185|MAG Nails &amp; Beauty Shop · Rodi</p>
+186|aria-label="Torna su"
+187|<title>Prodotti Ritzy Nails a Rodi · Builder Gel, Base &amp; Semipermanente · MAG Nails</title>
+188|=
+189|=
+190|<meta property="og:title" content="I nostri prodotti · MAG Nails &amp; Beauty Shop" />
+191|<a href="index.html" class="pnav__back">← Torna al sito</a>
+192|>Vai all’e-shop ↗</a>
+193|<p class="eyebrow reveal">Acquista online · Prodotti professionali per unghie</p>
+194|I nostri <em>prodotti</em></h1>
+195|I builder gel, le basi e gli smalti semipermanenti che usiamo ogni giorno in studio. Tocca un prodotto per ordinarlo sull’e-shop Ritzy Nails.
+196|aria-label="Filtra i prodotti"
+197|aria-pressed="true">Tutti <span
+198|aria-pressed="false">Builder gel <span
+199|aria-pressed="false">Basi <span
+200|aria-pressed="false">Semipermanenti <span
+201|aria-pressed="false">Nail art <span
+202|Trova i tuoi <em>preferiti</em></h2>
+203|Scopri tutta la gamma Ritzy Nails, in ogni colore e formato, sul negozio online.
+204|<span>Visita l’e-shop</span>
+205|MAG Nails &amp; Beauty Shop · Rodi</p>
+206|aria-label="Torna su"

@@ -1,0 +1,36 @@
+{
+ "langLabel": "Lingua",
+ "logoAlt": "Logo MAG Nails &amp; Beauty Shop",
+ "homeLabel": "Home MAG Nails",
+ "ui": {
+  "days": ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"],
+  "daysOn": ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"],
+  "closed": "Chiuso", "openNow": "Aperto ora", "closingSoon": "Chiude a breve", "closedNow": "Chiuso ora",
+  "todayUntil": "Oggi fino alle {t}", "closesIn": "Chiude tra {d}", "opens": "Apre {when} alle {t}",
+  "today": "oggi", "tomorrow": "domani", "inDur": "tra {d}", "todayBadge": "Oggi",
+  "d": "g", "h": "h", "min": "min", "lessMin": "meno di un minuto", "view": "Vedi +", "viewLarger": "ingrandisci", "hello": "Ciao!"
+ },
+ "products": {
+  "shop": "Acquista", "shopAria": "Acquista {n} sull’e-shop",
+  "types": ["Premium Builder Gel", "Builder Gel + Milky Top", "Base", "Smalto semipermanente", "Set Ritzy LAC", "Decorazioni a mano", "Builder Gel", "Smalti Ritzy LAC"],
+  "text": [
+   "Un builder gel rosa fragola delicato per unghie forti e naturali.",
+   "Builder gel bianco latte facile da modellare, con finitura Milky Top.",
+   "Una base forte e autolivellante in un delicato rosa ballerina.",
+   "Un rosso classico, intenso e brillante, per ogni stagione.",
+   "Una collezione estiva di tonalità Ritzy LAC.",
+   "Fiori dipinti a mano e foglia oro, realizzati con prodotti Ritzy.",
+   "Forme a mandorla e stiletto lunghe e forti con il builder gel Easy Shape.",
+   "La finitura bianco latte Easy Shape, da vicino.",
+   "I nostri builder gel, pronti per unghie forti e durature.",
+   "Una rubber base cremosa in un tono rosa naturale.",
+   "Guarda la texture: densa per costruire, morbida da applicare.",
+   "Glitter scintillanti dal frutti di bosco e prugna al blu e verde intensi.",
+   "Tonalità glitter Galaxy 316, 319 e 320 con un finish profondo e cangiante.",
+   "Una fresca tonalità menta pastello.",
+   "Un tenero rosa confetto.",
+   "Un glitter blu oceano scintillante.",
+   "Un nude latteo per unghie curate ogni giorno."
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "langLabel": "Dil",
+ "logoAlt": "MAG Nails &amp; Beauty Shop logosu",
+ "homeLabel": "MAG Nails ana sayfa",
+ "ui": {
+  "days": [
+   "Pazartesi",
+   "Salı",
+   "Çarşamba",
+   "Perşembe",
+   "Cuma",
+   "Cumartesi",
+   "Pazar"
+  ],
+  "daysOn": [
+   "Pazartesi",
+   "Salı",
+   "Çarşamba",
+   "Perşembe",
+   "Cuma",
+   "Cumartesi",
+   "Pazar"
+  ],
+  "closed": "Kapalı",
+  "openNow": "Şu an açık",
+  "closingSoon": "Yakında kapanıyor",
+  "closedNow": "Şu an kapalı",
+  "todayUntil": "Bugün kapanış: {t}",
+  "closesIn": "{d} sonra kapanıyor",
+  "opens": "Açılış: {when}, saat {t}",
+  "today": "bugün",
+  "tomorrow": "yarın",
+  "inDur": "{d} sonra",
+  "todayBadge": "Bugün",
+  "d": "gün",
+  "h": "sa",
+  "min": "dk",
+  "lessMin": "bir dakikadan az",
+  "view": "Gör +",
+  "viewLarger": "büyüt",
+  "hello": "Merhaba!"
+ },
+ "products": {
+  "shop": "Satın al",
+  "shopAria": "{n} ürününü e-mağazadan satın alın",
+  "types": [
+   "Premium Builder Jel",
+   "Builder Jel + Milky Top",
+   "Baz",
+   "Kalıcı oje",
+   "Ritzy LAC oje seti",
+   "Elle çizilmiş tasarımlar",
+   "Builder Jel",
+   "Ritzy LAC kalıcı oje"
+  ],
+  "text": [
+   "Güçlü, doğal görünümlü tırnaklar için yumuşak çilek pembesi builder jel.",
+   "Kolay şekil alan süt beyazı builder jel, Milky Top ile tamamlanır.",
+   "Yumuşak balerin pembesinde güçlü, kendiliğinden yayılan baz.",
+   "Her mevsime yakışan zengin, parlak klasik kırmızı.",
+   "Ritzy LAC kalıcı oje renklerinden bir yaz koleksiyonu.",
+   "Ritzy ürünleriyle yapılmış elle çizilmiş çiçekler ve altın varak.",
+   "Easy Shape builder jel ile uzun, sağlam badem ve stiletto şekiller.",
+   "Süt beyazı Easy Shape bitişi, yakından.",
+   "Güçlü, uzun ömürlü tırnaklar için builder jellerimiz.",
+   "Doğal pembe tonda kremsi bir rubber base.",
+   "Dokuyu görün: yapılandırmaya yetecek kadar yoğun, sürmesi kolay.",
+   "Böğürtlen ve erikten derin maviye ve yeşile parıldayan simli tonlar.",
+   "Derin, ışıltılı bitişli Galaxy simli tonlar 316, 319 ve 320.",
+   "Ferah pastel nane tonu.",
+   "Yumuşak şeker pembesi.",
+   "Parıldayan okyanus mavisi sim.",
+   "Her gün bakımlı tırnaklar için sütlü nude."
+  ]
+ }
+}

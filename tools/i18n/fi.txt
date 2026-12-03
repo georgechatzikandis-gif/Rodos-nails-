@@ -1,0 +1,206 @@
+001|<title>MAG Nails Rodos · Kynsistudio, Manikyyri &amp; Kestopigmentointi</title>
+002|content="Kynsistudio Rodoksen kaupungissa, Kreikassa. Manikyyri, geelilakkaus, rubber base, kynsitaide, pedikyyri, puuterikulmat, lip blush, ripsien kohotus &amp; kulmien laminointi. Arvio 5/5. Varaa verkossa."
+003|<meta property="og:title" content="MAG Nails &amp; Beauty Shop · Kynsistudio Rodoksella" />
+004|<meta name="geo.placename" content="Rodos" />
+005|"description": "Kynsi- ja kauneushoitola Rodoksella, Kreikassa: manikyyri, geelilakkaus, rubber base, kynsitaide, pedikyyri, kulmien ja huulten kestopigmentointi, ripsien kohotus ja kulmien laminointi."
+006|=
+007|<p class="eyebrow hero__eyebrow">Kynsi- &amp; kauneushoitola · Rodos</p>
+008|Tarkkaa manikyyriä, virheetöntä geeliä ja käsin maalattua kynsitaidetta rauhallisessa, modernissa studiossa Rodoksen sydämessä.
+009|<p class="eyebrow reveal">UKK · Kynsistudio Rodoksella</p>
+010|Usein kysytyt <em>kysymykset</em></h2>
+011|<li><a href="#faq">UKK</a></li>
+012|Missä MAG Nails sijaitsee Rodoksella?
+013|MAG Nails and Beauty Shop on kynsi- ja kauneushoitola osoitteessa Alexandrou Papadiamanti 4 Rodoksen kaupungissa, Rodoksen saarella Kreikassa.
+014|Mitä kynsi- ja kauneuspalveluita tarjoatte Rodoksella?
+015|Manikyyri, geelilakkaus ja rubber base, kynsien vahvistus geelillä ja akryyligeelillä, kynsitaide, pedikyyri ja jalkahoidot, kestopigmentoidut kulmat (puuterikulmat), huulten kestopigmentointi, ripsien kohotus ja värjäys, kulmien laminointi sekä vahaus.
+016|Miten varaan kynsiajan Rodoksella?
+017|Varaa verkossa Treatwellin kautta milloin tahansa, päivällä tai yöllä. Voit myös soittaa numeroon +30 22410 69344 tai lähettää WhatsApp-viestin numeroon +30 6955 36 9825.
+018|Teettekö kulmien ja huulten kestopigmentointia Rodoksella?
+019|Kyllä. Jokainen kestopigmentoitu kulma suunnitellaan alusta asti kasvoillesi sopivaksi. Teemme puuterikulmia, vanhojen kulmatatuointien peittoja ja huulten lip blush -pigmentointia, ja korjauskäynnin parantumisen jälkeen.
+020|Teettekö pedikyyriä ja hoitoja halkeilleille kantapäille?
+021|Kyllä. Pedikyyrihoitomme poistaa kuivan ihon ja halkeamat kantapäistä ja jättää jalat pehmeiksi ja kosteutetuiksi. Hoidamme myös sisäänkasvaneita kynsiä, kovettumia, känsiä ja paksuuntuneita kynsiä.
+022|Mitkä ovat aukioloaikanne?
+023|Maanantaista torstaihin 09:00–20:00, perjantaina 12:00–20:00, lauantaina 09:00–17:00. Sunnuntaina suljettu.
+024|content="Kynnet, pedikyyri, kestopigmentoidut kulmat, ripset ja huulet Rodoksella. Varaa verkossa."
+025|=
+026|=
+027|>Tuotteet</a>
+028|>Palvelut</a>
+029|>Galleria</a>
+030|<a href="#pedicure">Pedikyyri</a>
+031|<a href="#brows">Kulmat</a>
+032|<a href="#lashes">Ripset</a>
+033|<a href="#lips">Huulet</a>
+034|<a href="#about">Meistä</a>
+035|<a href="#hours">Aukiolo</a>
+036|<a href="#visit">Yhteystiedot</a>
+037|>Varaa</a>
+038|aria-label="Avaa valikko"
+039|aria-label="Kurkistus MAG Nails -studioon"
+040|aria-label="Vieritä alas"
+041|<span class="scroll-down__text">Vieritä</span>
+042|<p class="eyebrow reveal">Ritzy Nails · Kauppa</p>
+043|Tutustu <em>tuotteisiimme</em></h2>
+044|Rakennegeelit, aluslakat ja geelilakat: samat ammattituotteet, joita käytämme studiolla, nyt myös sinulle.
+045|<span>Katso tuotteemme</span>
+046|>Verkkokauppaan ↗</a>
+047|Yksityiskohtia, jotka <em>kertovat</em> sinusta.</h1>
+048|>Varaa verkossa</a>
+049|>Katso palvelut</a>
+050|>Tuotteemme</a>
+051|aria-label="Varaa nyt Treatwellissä"
+052|lengthAdjust="spacing">VARAA NYT · NAILS &amp; BEAUTY · VARAA NYT · NAILS &amp; BEAUTY ·</textPath>
+053|<span>Manikyyri</span><i>✦</i><span>Pedikyyri</span><i>✦</i><span>Geelilakka</span><i>✦</i><span>Kynsitaide</span><i>✦</i><span>Kulmat &amp; Ripset</span><i>✦</i><span>Vahaus</span><i>✦</i>
+054|>01 — Palvelut<
+055|>Palvelumme</h2>
+056|data-tab="nails">Kynnet</button>
+057|data-tab="feet">Pedikyyri</button>
+058|data-tab="beauty">Kauneus</button>
+059|>Varaa →</a>
+060|<h3>Manikyyri</h3><p>Muotoilu, kynsinauhojen hoito &amp; lakkaus</p>
+061|<h3>Rubber Base</h3><p>Vahva, joustava pohja luonnonkynsille, joka kestää pitkään</p>
+062|<h3>Geeli- &amp; Acrygel-vahvistus</h3><p>Lisäkestävyyttä luonnonkynsillesi</p>
+063|<h3>Kynsitaide</h3><p>French, ombre ja yksilölliset kuviot</p>
+064|<h3>Miesten manikyyri</h3><p>Siisti, huoliteltu ja luonnollinen</p>
+065|<h3>Kynsien &amp; geelin poisto</h3><p>Hellävarainen poisto, joka suojaa luonnonkynttä</p>
+066|<h3>Pedikyyri lakkauksella</h3><p>Kokonaisvaltainen jalkahoito valitsemallasi värillä</p>
+067|<h3>Hoitava pedikyyri</h3><p>Syvähoito kuivalle iholle ja halkeilleille kantapäille</p>
+068|<h3>Jalkahoidot</h3><p>Sisäänkasvaneet kynnet, kovettumat, känsät, paksuuntuneet &amp; ongelmakynnet</p>
+069|<h3>Kestopigmentoidut kulmat (puuterikulmat)</h3><p>Suunniteltu alusta asti kasvoillesi</p>
+070|<h3>Vanhan kulmatatuoinnin peitto</h3><p>Raikas, luonnollinen ilme vanhan tatuoinnin päälle</p>
+071|<h3>Huulten kestopigmentointi</h3><p>Lip blush ja akvarellihuulet, pehmeä luonnollinen väri</p>
+072|<h3>Kulmien muotoilu</h3><p>Vahalla, pinseteillä tai langalla</p>
+073|<h3>Kulmien laminointi</h3><p>Tuuheammat, kammatut ja selkeät kulmat</p>
+074|<h3>Kulmien värjäys</h3><p>Väriä ja ryhtiä kulmillesi</p>
+075|<h3>Ripsien kohotus &amp; värjäys</h3><p>Luonnollinen taivutus ja väri omille ripsillesi</p>
+076|<h3>Kasvojen vahaus</h3><p>Ylähuuli ja kasvot</p>
+077|>02 — Työmme<
+078|Tehty <em>MAGissa</em></h2>
+079|Aitoja töitä studiostamme. Napauta kuvaa tai videota nähdäksesi sen lähempää.
+080|>03 — Pedikyyri<
+081|Askelia <em>pehmeästi</em></h2>
+082|<p class="eyebrow reveal">Ennen &amp; jälkeen</p>
+083|Kuivista, halkeilleista kantapäistä pehmeisiin, terveisiin jalkoihin
+084|Pedikyyrimme hoitaa koko jalan: kuiva iho ja halkeamat kantapäistä poistetaan hellävaraisesti, iho silotetaan ja kosteutetaan, ja kynnet muotoillaan ja viimeistellään lempivärilläsi.
+085|Vedä kuvan päällä olevaa palkkia nähdäksesi eron
+086|alt="Pedikyyrin jälkeen: sileät, terveet kantapäät"
+087|alt="Ennen pedikyyriä: kuivat, halkeilleet kantapäät"
+088|aria-hidden="true">Ennen</span>
+089|aria-hidden="true">Jälkeen</span>
+090|aria-label="Vertaa ennen ja jälkeen: liu’uta vasemmalle nähdäksesi enemmän lopputulosta"
+091|>04 — Kulmat<
+092|Kulmat, jotka on <em>suunniteltu</em> sinulle</h2>
+093|aria-label="Asiakas esittelee uusia kestopigmentoituja kulmiaan"
+094|<p class="eyebrow reveal">Kestopigmentointi</p>
+095|Kestopigmentoidut kulmat, piirretty alusta asti
+096|Jokainen kestopigmentoitu kulma alkaa suunnitelmasta. Mittaamme ja piirrämme muodon ensin kasvoillesi, hyväksymme sen yhdessä ja vasta sitten aloitamme, jotta lopputulos sopii piirteisiisi ja näyttää luonnolliselta.
+097|<h4>Suunnittelu</h4><p>Muoto mitataan ja piirretään kasvoillesi sopivaksi.</p>
+098|<h4>Pigmentointi</h4><p>Pehmeät puuterikulmat tai vanhan tatuoinnin peitto.</p>
+099|<h4>Korjaus</h4><p>Parantumisen jälkeen viimeistelemme lopputuloksen.</p>
+100|aria-label="Suodata tuloksia"
+101|aria-pressed="true">Kaikki <span
+102|aria-pressed="false">Ennen &amp; jälkeen <span
+103|>05 — Ripset<
+104|Ripset, jotka <em>kohottavat</em></h2>
+105|<p class="eyebrow reveal">Ripsien kohotus &amp; kulmahoito</p>
+106|Omat ripsesi, kauniisti kohotettuina
+107|Ei pidennyksiä, ei liimaa: ripsien kohotus taivuttaa ja avaa luonnolliset ripsesi, ja värjäys antaa niille syvyyttä. Yhdistä kulmien laminointiin tai muotoiluun raikkaan, huolitellun ilmeen saamiseksi viikoiksi.
+108|<h4>Ripsien kohotus &amp; värjäys</h4><p>Luonnollinen taivutus ja tummempi väri omille ripsillesi.</p>
+109|<h4>Kulmien laminointi</h4><p>Kammatut, tuuheammat ja täydellisesti asettuneet kulmat.</p>
+110|<h4>Kulmien muotoilu &amp; värjäys</h4><p>Siisti muoto ja väri, jotka kehystävät silmäsi.</p>
+111|Herää kauniina · pysy vaivattoman luonnollisena
+112|aria-label="Ripsien kohotus ja värjäys, ennen ja jälkeen"
+113|aria-label="Suodata ripsitulokset"
+114|aria-pressed="false">Kulmien laminointi <span
+115|>06 — Huulet<
+116|Huulet, <em>pehmeästi</em> korostetut</h2>
+117|<p class="eyebrow reveal">Kestopigmentointi</p>
+118|>Huulten kestopigmentointi</h3>
+119|Pehmeä, luonnollisen näköinen väri ja rajaus huulillesi. Valitsemme sävyn yhdessä ja muotoilemme sen kasvoillesi sopivaksi, jotta huulesi näyttävät raikkailta joka päivä ilman huulipunaa.
+120|<h4>Väri</h4><p>Valitsemme sinulle sopivan sävyn, pehmeästä roosasta syvään punaiseen.</p>
+121|<h4>Muoto</h4><p>Huulten rajaus suunnitellaan ja väri levitetään hellävaraisesti.</p>
+122|<h4>Parantuminen &amp; virkistys</h4><p>Väri pehmenee parantuessaan ja sitä voi virkistää myöhemmin.</p>
+123|Lip blush · akvarellihuulet · värin virkistys
+124|aria-label="Lähikuva huulten kestopigmentoinnista"
+125|aria-label="Suodata huulitulokset"
+126|aria-pressed="false">Parantuneet tulokset <span
+127|aria-label="Työmme" hidden
+128|aria-label="Sulje"
+129|aria-label="Edellinen"
+130|aria-label="Seuraava"
+131|aria-label="Verkkokauppa"
+132|<p class="eyebrow reveal">Osta verkosta</p>
+133|Tuotteet, joita <em>rakastamme</em>, nyt sinulle</h2>
+134|Ritzy Nailsin geelilakat, rakennepohjat ja kynsienhoitotuotteet, samat tuotteet joita käytämme studiolla. Tilaa verkosta kotiin toimitettuna.
+135|<span>Siirry verkkokauppaan</span>
+136|alt="MAG Nailsin kynsiteknikko tekee geelimanikyyriä studiolla"
+137|>07 — Studio<
+138|Puhtaat linjat. <em>Huolelliset</em> kädet.</h2>
+139|MAG Nails &amp; Beauty Shopissa uskomme, että kauniit kynnet ovat yksityiskohdissa: täydellinen muoto, siisti kynsinauhalinja ja kestävä väri. Jokainen käynti alkaa konsultaatiolla, jotta lähdet juuri sen kanssa, mitä halusit.
+140|Steriloidut välineet jokaiselle asiakkaalle
+141|Laadukkaat geeli- &amp; lakkamerkit
+142|Yksilöllistä kynsitaidetta toiveesta
+143|Rento, ystävällinen tunnelma
+144|>08 — Käyntisi<
+145|>Näin se toimii</h2>
+146|<h3>Varaa</h3><p>Valitse palvelu ja sinulle sopiva aika.</p>
+147|<h3>Konsultaatio</h3><p>Sovimme yhdessä muodon, pituuden ja värin.</p>
+148|<h3>Rentoudu</h3><p>Nojaa taaksepäin, kun me huolehdimme yksityiskohdista.</p>
+149|<h3>Loista</h3><p>Lähde kynsien kanssa, joita et malta lakata katsomasta.</p>
+150|>09 — Arviot<
+151|Asiakkaidemme <em>suosikki</em></h2>
+152|</b> arviota</span>
+153|>10 — Ajanvaraus<
+154|Varaa oma <em>hetkesi</em></h2>
+155|Kaikki ajat varataan verkossa Treatwellin kautta. Valitse palvelu, katso vapaat ajat ja varaa muutamalla klikkauksella, päivällä tai yöllä.
+156|<span>Varaa verkossa</span>
+157|<li><b>1</b>Valitse palvelu</li>
+158|<li><b>2</b>Valitse vapaa aika</li>
+159|<li><b>3</b>Valmista — nähdään studiolla</li>
+160|>11 — Aukioloajat<
+161|Milloin meidät <em>löytää</em></h2>
+162|Rodoksen aika <b>
+163|>12 — Yhteystiedot<
+164|>Tule käymään</h2>
+165|<h3>Osoite</h3>
+166|<h3>Yhteystiedot</h3>
+167|aria-label="Yhteystiedot ja ajanvaraus"
+168|<span class="fab__label">Seuraa meitä Instagramissa</span>
+169|<span class="fab__label">Tuotteemme</span>
+170|<span class="fab__label">Varaa verkossa</span>
+171|<span class="fab__label">Viesti WhatsAppissa</span>
+172|aria-label="Ota yhteyttä tai varaa aika"
+173|<span>Jätä meille arvio</span>
+174|<p>Kävitkö MAGissa? Kuulisimme mielellämme mielipiteesi.</p>
+175|<span>Kirjoita Google-arvio</span>
+176|<span>Jätä arvio</span>
+177|Kynnet · Kulmat · Ripset · Huulet · Pedikyyri ·
+178|Kynnet, kulmat, ripset &amp; kestopigmentointi Rodoksen sydämessä.
+179|aria-label="Alatunniste"
+180|<h3>Tutustu</h3>
+181|<li><a href="#gallery">Työmme</a></li>
+182|<li><a href="#reviews">Arviot</a></li>
+183|<h3>Käynti &amp; yhteystiedot</h3>
+184|<h3>Aukioloajat</h3>
+185|MAG Nails &amp; Beauty Shop · Rodos</p>
+186|aria-label="Takaisin ylös"
+187|<title>Ritzy Nails -tuotteet Rodoksella · Rakennegeeli, Pohja &amp; Geelilakka · MAG Nails</title>
+188|=
+189|=
+190|<meta property="og:title" content="Tuotteemme · MAG Nails &amp; Beauty Shop" />
+191|<a href="index.html" class="pnav__back">← Takaisin sivustolle</a>
+192|>Verkkokauppaan ↗</a>
+193|<p class="eyebrow reveal">Osta verkosta · Ammattilaisten kynsituotteet</p>
+194|Tuotteemme <em>valikoima</em></h1>
+195|Rakennegeelit, pohjat ja geelilakat, joita käytämme päivittäin studiolla. Napauta tuotetta tilataksesi sen Ritzy Nailsin verkkokaupasta.
+196|aria-label="Suodata tuotteita"
+197|aria-pressed="true">Kaikki <span
+198|aria-pressed="false">Rakennegeelit <span
+199|aria-pressed="false">Pohjat <span
+200|aria-pressed="false">Geelilakat <span
+201|aria-pressed="false">Kynsitaide <span
+202|Löydä <em>suosikkisi</em></h2>
+203|Tutustu koko Ritzy Nails -valikoimaan, kaikissa väreissä ja ko'oissa, verkkokaupassa.
+204|<span>Siirry verkkokauppaan</span>
+205|MAG Nails &amp; Beauty Shop · Rodos</p>
+206|aria-label="Takaisin ylös"

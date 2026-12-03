@@ -1,0 +1,36 @@
+{
+ "langLabel": "Sprache",
+ "logoAlt": "Logo MAG Nails &amp; Beauty Shop",
+ "homeLabel": "MAG Nails Startseite",
+ "ui": {
+  "days": ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"],
+  "daysOn": ["am Montag", "am Dienstag", "am Mittwoch", "am Donnerstag", "am Freitag", "am Samstag", "am Sonntag"],
+  "closed": "Geschlossen", "openNow": "Jetzt geöffnet", "closingSoon": "Schließt bald", "closedNow": "Jetzt geschlossen",
+  "todayUntil": "Heute bis {t}", "closesIn": "Schließt in {d}", "opens": "Öffnet {when} um {t}",
+  "today": "heute", "tomorrow": "morgen", "inDur": "in {d}", "todayBadge": "Heute",
+  "d": "T.", "h": "Std.", "min": "Min.", "lessMin": "weniger als einer Minute", "view": "Ansehen +", "viewLarger": "vergrößern", "hello": "Hallo!"
+ },
+ "products": {
+  "shop": "Jetzt kaufen", "shopAria": "{n} im E-Shop kaufen",
+  "types": ["Premium Builder Gel", "Builder Gel + Milky Top", "Base", "Gellack", "Ritzy LAC Gellack-Set", "Handgemalte Designs", "Builder Gel", "Ritzy LAC Gellack"],
+  "text": [
+   "Ein zart erdbeerrosa Builder Gel für starke, natürlich aussehende Nägel.",
+   "Milchweißes Builder Gel, das sich leicht formen lässt, mit Milky Top als Finish.",
+   "Eine starke, selbstnivellierende Base in zartem Ballerina-Rosa.",
+   "Ein sattes, glänzendes klassisches Rot für jede Jahreszeit.",
+   "Eine Sommerkollektion von Ritzy LAC Gellack-Farben.",
+   "Handgemalte Blumen und Blattgold, gestaltet mit Ritzy Produkten.",
+   "Lange, starke Mandel- und Stiletto-Formen mit Easy Shape Builder Gel.",
+   "Das milchweiße Easy Shape Finish aus der Nähe.",
+   "Unsere Builder Gele, bereit für starke, langhaltende Nägel.",
+   "Eine cremige Rubber Base in natürlichem Rosé.",
+   "Sehen Sie die Textur: dick genug zum Aufbauen, leicht aufzutragen.",
+   "Funkelnde Glitzerfarben von Beere und Pflaume bis zu tiefem Blau und Grün.",
+   "Galaxy-Glitzerfarben 316, 319 und 320 mit tiefem, schimmerndem Finish.",
+   "Ein frisches Pastell-Mint.",
+   "Ein zartes Bonbonrosa.",
+   "Ein funkelnder ozeanblauer Glitzer.",
+   "Ein milchiges Nude für gepflegte Alltagsnägel."
+  ]
+ }
+}

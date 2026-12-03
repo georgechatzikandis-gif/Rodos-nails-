@@ -1,0 +1,206 @@
+001|<title>MAG Nails Rhodos · Nagelsalon, Manicure &amp; Permanente Make-up</title>
+002|content="Nagelsalon in Rhodos-Stad, Griekenland. Manicure, gellak, rubber base, nail art, pedicure, powder brows, lip blush, lash lift &amp; brow lamination. Beoordeeld met 5/5. Boek online."
+003|<meta property="og:title" content="MAG Nails &amp; Beauty Shop · Nagelsalon op Rhodos" />
+004|<meta name="geo.placename" content="Rhodos" />
+005|"description": "Nagel- en schoonheidssalon op Rhodos, Griekenland: manicure, gellak, rubber base, nail art, pedicure, permanente make-up voor wenkbrauwen en lippen, lash lift en brow lamination."
+006|=
+007|<p class="eyebrow hero__eyebrow">Nagel- &amp; schoonheidssalon · Rhodos</p>
+008|Nauwkeurige manicures, perfecte gel en met de hand geschilderde nail art in een rustige, moderne studio in het hart van Rhodos.
+009|<p class="eyebrow reveal">FAQ · Nagelsalon op Rhodos</p>
+010|Veelgestelde <em>vragen</em></h2>
+011|<li><a href="#faq">FAQ</a></li>
+012|Waar is MAG Nails op Rhodos?
+013|MAG Nails and Beauty Shop is een nagel- en schoonheidssalon aan de Alexandrou Papadiamanti 4 in Rhodos-Stad, op het eiland Rhodos in Griekenland.
+014|Welke nagel- en beautybehandelingen bieden jullie aan op Rhodos?
+015|Manicure, gellak en rubber base, nagelversteviging met gel en acrygel, nail art, pedicure en voetbehandelingen, permanente wenkbrauwen (powder brows), semi-permanente lipmake-up, lash lift met verven, brow lamination en harsen.
+016|Hoe boek ik een nagelafspraak op Rhodos?
+017|Boek online via Treatwell, op elk moment van de dag of nacht. Je kunt ook bellen naar +30 22410 69344 of een WhatsApp-bericht sturen naar +30 6955 36 9825.
+018|Doen jullie permanente make-up voor wenkbrauwen en lippen op Rhodos?
+019|Ja. Elke permanente wenkbrauw wordt op maat van je gezicht ontworpen. We bieden powder brows, het bijwerken van oude wenkbrauwtatoeages en semi-permanente lip blush, met een touch-up na het genezen.
+020|Doen jullie pedicure en behandelingen voor kloofjes in de hielen?
+021|Ja. Onze pedicurebehandeling verwijdert droge huid en kloven in de hielen en laat je voeten zacht en gehydrateerd achter. We behandelen ook ingegroeide nagels, eelt, likdoorns en verdikte nagels.
+022|Wat zijn jullie openingstijden?
+023|Maandag tot donderdag 09:00 tot 20:00, vrijdag 12:00 tot 20:00, zaterdag 09:00 tot 17:00. Zondag gesloten.
+024|content="Nagels, pedicure, permanente wenkbrauwen, wimpers en lippen op Rhodos. Boek online."
+025|=
+026|=
+027|>Producten</a>
+028|>Behandelingen</a>
+029|>Galerij</a>
+030|<a href="#pedicure">Pedicure</a>
+031|<a href="#brows">Wenkbrauwen</a>
+032|<a href="#lashes">Wimpers</a>
+033|<a href="#lips">Lippen</a>
+034|<a href="#about">Over ons</a>
+035|<a href="#hours">Tijden</a>
+036|<a href="#visit">Contact</a>
+037|>Boeken</a>
+038|aria-label="Menu openen"
+039|aria-label="Een kijkje in de MAG Nails studio"
+040|aria-label="Naar beneden scrollen"
+041|<span class="scroll-down__text">Scroll</span>
+042|<p class="eyebrow reveal">Ritzy Nails · Shop</p>
+043|Bekijk onze <em>producten</em></h2>
+044|Builder gels, bases en gellakken: dezelfde professionele producten die we in de studio gebruiken, nu ook voor jou.
+045|<span>Bekijk onze producten</span>
+046|>Naar de webshop ↗</a>
+047|Details die voor jou <em>spreken</em>.</h1>
+048|>Online boeken</a>
+049|>Bekijk behandelingen</a>
+050|>Onze producten</a>
+051|aria-label="Nu boeken via Treatwell"
+052|lengthAdjust="spacing">NU BOEKEN · NAILS &amp; BEAUTY · NU BOEKEN · NAILS &amp; BEAUTY ·</textPath>
+053|<span>Manicure</span><i>✦</i><span>Pedicure</span><i>✦</i><span>Gellak</span><i>✦</i><span>Nail Art</span><i>✦</i><span>Wenkbrauwen &amp; Wimpers</span><i>✦</i><span>Harsen</span><i>✦</i>
+054|>01 — Behandelingen<
+055|>Onze behandelingen</h2>
+056|data-tab="nails">Nagels</button>
+057|data-tab="feet">Pedicure</button>
+058|data-tab="beauty">Beauty</button>
+059|>Boeken →</a>
+060|<h3>Manicure</h3><p>Vijlen, nagelriemverzorging &amp; lak</p>
+061|<h3>Rubber Base</h3><p>Sterke, flexibele basis voor natuurlijke nagels die lang meegaat</p>
+062|<h3>Versteviging met Gel &amp; Acrygel</h3><p>Extra sterkte voor je natuurlijke nagels</p>
+063|<h3>Nail Art</h3><p>French, ombré en eigen ontwerpen</p>
+064|<h3>Herenmanicure</h3><p>Schoon, verzorgd en natuurlijk</p>
+065|<h3>Verwijderen van Nagels &amp; Gel</h3><p>Zachte verwijdering die de natuurlijke nagel beschermt</p>
+066|<h3>Pedicure met Lak</h3><p>Complete voetverzorging met de kleur van je keuze</p>
+067|<h3>Pedicurebehandeling</h3><p>Diepe verzorging voor droge huid en gebarsten hielen</p>
+068|<h3>Voetbehandelingen</h3><p>Ingegroeide nagels, eelt, likdoorns, verdikte &amp; probleemnagels</p>
+069|<h3>Permanente Wenkbrauwen (Powder Brows)</h3><p>Op maat ontworpen voor je gezicht</p>
+070|<h3>Wenkbrauwtatoeage Bijwerken</h3><p>Een frisse, natuurlijke look over een oude tatoeage</p>
+071|<h3>Semi-permanente Lipmake-up</h3><p>Lip blush en aquarel lips, zachte natuurlijke kleur</p>
+072|<h3>Wenkbrauwen Epileren</h3><p>Met wax, pincet of draad</p>
+073|<h3>Brow Lamination</h3><p>Vollere, opgeborstelde, gedefinieerde wenkbrauwen</p>
+074|<h3>Wenkbrauwen Verven</h3><p>Kleur en definitie voor je wenkbrauwen</p>
+075|<h3>Lash Lift &amp; Verven</h3><p>Een natuurlijke krul en kleur voor je eigen wimpers</p>
+076|<h3>Gezicht Harsen</h3><p>Bovenlip en gezicht</p>
+077|>02 — Ons werk<
+078|Gemaakt bij <em>MAG</em></h2>
+079|Echte nagels uit onze studio. Tik op een foto of video om hem van dichtbij te bekijken.
+080|>03 — Pedicure<
+081|Stap <em>zacht</em> naar buiten</h2>
+082|<p class="eyebrow reveal">Voor &amp; na</p>
+083|Van droge, gebarsten hielen naar zachte, gezonde voeten
+084|Onze pedicure verzorgt de hele voet: droge huid en kloven in de hielen worden zacht verwijderd, de huid wordt gladgemaakt en gehydrateerd, en je nagels worden gevijld en afgewerkt met je favoriete kleur.
+085|Sleep de balk over de foto om het verschil te zien
+086|alt="Na de pedicure: gladde, gezonde hielen"
+087|alt="Voor de pedicure: droge, gebarsten hielen"
+088|aria-hidden="true">Voor</span>
+089|aria-hidden="true">Na</span>
+090|aria-label="Vergelijk voor en na: schuif naar links om meer van het resultaat te zien"
+091|>04 — Wenkbrauwen<
+092|Wenkbrauwen, voor jou <em>ontworpen</em></h2>
+093|aria-label="Klant laat haar nieuwe permanente wenkbrauwen zien"
+094|<p class="eyebrow reveal">Permanente make-up</p>
+095|Permanente wenkbrauwen, vanaf nul getekend
+096|Elke permanente wenkbrauw begint met een ontwerp. We meten en tekenen de vorm eerst op je gezicht, stemmen die samen af en beginnen pas daarna, zodat het resultaat bij je gelaatstrekken past en er natuurlijk uitziet.
+097|<h4>Ontwerp</h4><p>De vorm wordt opgemeten en passend bij je gezicht getekend.</p>
+098|<h4>Tatoeage</h4><p>Zachte powder brows of het bijwerken van een oude tatoeage.</p>
+099|<h4>Touch-up</h4><p>Na het genezen perfectioneren we het eindresultaat.</p>
+100|aria-label="Resultaten filteren"
+101|aria-pressed="true">Alles <span
+102|aria-pressed="false">Voor &amp; na <span
+103|>05 — Wimpers<
+104|Wimpers die je <em>optillen</em></h2>
+105|<p class="eyebrow reveal">Lash lift &amp; wenkbrauwverzorging</p>
+106|Je eigen wimpers, prachtig gelift
+107|Geen extensions, geen lijm: een lash lift krult en opent je natuurlijke wimpers, en verven geeft ze diepte. Combineer het met brow lamination of epileren voor een frisse, verzorgde look die wekenlang blijft.
+108|<h4>Lash lift &amp; verven</h4><p>Een natuurlijke krul en donkerdere kleur voor je eigen wimpers.</p>
+109|<h4>Brow lamination</h4><p>Opgeborstelde, vollere en perfect gefixeerde wenkbrauwen.</p>
+110|<h4>Wenkbrauwen epileren &amp; verven</h4><p>Een strakke vorm en kleur die je ogen omlijsten.</p>
+111|Word mooi wakker · blijf moeiteloos natuurlijk
+112|aria-label="Lash lift en verven, voor en na"
+113|aria-label="Wimperresultaten filteren"
+114|aria-pressed="false">Brow lamination <span
+115|>06 — Lippen<
+116|Lippen, <em>zacht</em> gedefinieerd</h2>
+117|<p class="eyebrow reveal">Semi-permanente make-up</p>
+118|>Semi-permanente lipmake-up</h3>
+119|Zachte, natuurlijk ogende kleur en contour voor je lippen. We kiezen samen de tint en de vorm die bij je gezicht past, zodat je lippen er elke dag fris uitzien, zonder lippenstift.
+120|<h4>Kleur</h4><p>We kiezen de juiste tint voor jou, van zacht roze tot diep rood.</p>
+121|<h4>Vorm</h4><p>De lipcontour wordt ontworpen en de kleur zacht aangebracht.</p>
+122|<h4>Genezen &amp; opfrissen</h4><p>De kleur wordt zachter tijdens het genezen en kan later worden opgefrist.</p>
+123|Lip blush · aquarel lips · kleur opfrissen
+124|aria-label="Close-up van semi-permanente lipkleur"
+125|aria-label="Lipresultaten filteren"
+126|aria-pressed="false">Genezen resultaten <span
+127|aria-label="Ons werk" hidden
+128|aria-label="Sluiten"
+129|aria-label="Vorige"
+130|aria-label="Volgende"
+131|aria-label="Webshop"
+132|<p class="eyebrow reveal">Online winkelen</p>
+133|De producten waar we <em>dol</em> op zijn, nu voor jou</h2>
+134|Gellakken, builder bases en nagelverzorging van Ritzy Nails, dezelfde producten die we in de studio gebruiken. Bestel online en laat ze bezorgen.
+135|<span>Naar de webshop</span>
+136|alt="Een nagelstyliste van MAG Nails doet een gelmanicure in de studio"
+137|>07 — De studio<
+138|Strakke lijnen. <em>Zorgvuldige</em> handen.</h2>
+139|Bij MAG Nails &amp; Beauty Shop geloven we dat mooie nagels in de details zitten: de perfecte vorm, een strakke nagelriemlijn en kleur die blijft. Elke afspraak begint met een gesprek, zodat je weggaat met precies wat je wilde.
+140|Gesteriliseerde instrumenten voor elke klant
+141|Premium merken gel &amp; lak
+142|Eigen nail art op verzoek
+143|Ontspannen, vriendelijke sfeer
+144|>08 — Je bezoek<
+145|>Zo werkt het</h2>
+146|<h3>Boeken</h3><p>Kies een behandeling en een tijd die jou uitkomt.</p>
+147|<h3>Overleggen</h3><p>Samen bespreken we vorm, lengte en kleur.</p>
+148|<h3>Ontspannen</h3><p>Leun achterover terwijl wij voor de details zorgen.</p>
+149|<h3>Stralen</h3><p>Ga weg met nagels waar je niet op uitgekeken raakt.</p>
+150|>09 — Reviews<
+151|Geliefd bij onze <em>klanten</em></h2>
+152|</b> reviews</span>
+153|>10 — Afspraken<
+154|Boek jouw <em>moment</em></h2>
+155|Alle afspraken worden online geboekt via Treatwell. Kies je behandeling, bekijk de beschikbare tijden en boek in een paar klikken, dag en nacht.
+156|<span>Online boeken</span>
+157|<li><b>1</b>Kies je behandeling</li>
+158|<li><b>2</b>Kies een vrij tijdstip</li>
+159|<li><b>3</b>Klaar — tot ziens in de studio</li>
+160|>11 — Openingstijden<
+161|Wanneer je ons <em>vindt</em></h2>
+162|Tijd op Rhodos <b>
+163|>12 — Contact<
+164|>Kom langs</h2>
+165|<h3>Adres</h3>
+166|<h3>Contact</h3>
+167|aria-label="Contact en boeken"
+168|<span class="fab__label">Volg ons op Instagram</span>
+169|<span class="fab__label">Onze producten</span>
+170|<span class="fab__label">Online boeken</span>
+171|<span class="fab__label">Bericht via WhatsApp</span>
+172|aria-label="Neem contact op of boek een afspraak"
+173|<span>Laat een review achter</span>
+174|<p>Ben je bij MAG geweest? We horen graag wat je ervan vond.</p>
+175|<span>Schrijf een Google-review</span>
+176|<span>Schrijf een review</span>
+177|Nagels · Wenkbrauwen · Wimpers · Lippen · Pedicure ·
+178|Nagels, wenkbrauwen, wimpers &amp; semi-permanente make-up in het hart van Rhodos.
+179|aria-label="Voettekst"
+180|<h3>Ontdek</h3>
+181|<li><a href="#gallery">Ons werk</a></li>
+182|<li><a href="#reviews">Reviews</a></li>
+183|<h3>Bezoek &amp; contact</h3>
+184|<h3>Openingstijden</h3>
+185|MAG Nails &amp; Beauty Shop · Rhodos</p>
+186|aria-label="Terug naar boven"
+187|<title>Ritzy Nails Producten op Rhodos · Builder Gel, Base &amp; Gellak · MAG Nails</title>
+188|=
+189|=
+190|<meta property="og:title" content="Onze producten · MAG Nails &amp; Beauty Shop" />
+191|<a href="index.html" class="pnav__back">← Terug naar de site</a>
+192|>Naar de webshop ↗</a>
+193|<p class="eyebrow reveal">Online winkelen · Professionele nagelproducten</p>
+194|Onze <em>producten</em></h1>
+195|De builder gels, bases en gellakken die we elke dag in de studio gebruiken. Tik op een product om het te bestellen in de Ritzy Nails webshop.
+196|aria-label="Producten filteren"
+197|aria-pressed="true">Alles <span
+198|aria-pressed="false">Builder gels <span
+199|aria-pressed="false">Bases <span
+200|aria-pressed="false">Gellak <span
+201|aria-pressed="false">Nail art <span
+202|Vind je <em>favorieten</em></h2>
+203|Ontdek het volledige Ritzy Nails assortiment, in alle kleuren en maten, in de webshop.
+204|<span>Naar de webshop</span>
+205|MAG Nails &amp; Beauty Shop · Rhodos</p>
+206|aria-label="Terug naar boven"

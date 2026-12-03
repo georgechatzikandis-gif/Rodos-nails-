@@ -1,0 +1,206 @@
+001|<title>MAG Nails Rodos · Tırnak Salonu, Manikür &amp; Kalıcı Makyaj</title>
+002|content="Rodos şehir merkezinde tırnak salonu. Manikür, kalıcı oje, rubber base, nail art, pedikür, kalıcı kaş, lip blush, kirpik lifting &amp; kaş laminasyonu. 5/5 puan. Online randevu alın."
+003|<meta property="og:title" content="MAG Nails &amp; Beauty Shop · Rodos’ta Tırnak Salonu" />
+004|<meta name="geo.placename" content="Rodos" />
+005|"description": "Rodos, Yunanistan’da tırnak ve güzellik salonu: manikür, kalıcı oje, rubber base, nail art, pedikür, kalıcı kaş ve dudak makyajı, kirpik lifting ve kaş laminasyonu."
+006|=
+007|<p class="eyebrow hero__eyebrow">Tırnak &amp; güzellik salonu · Rodos</p>
+008|Rodos’un kalbinde, sakin ve modern bir stüdyoda özenli manikür, kusursuz jel ve elle çizilmiş nail art.
+009|<p class="eyebrow reveal">SSS · Rodos’ta tırnak salonu</p>
+010|Sıkça sorulan <em>sorular</em></h2>
+011|<li><a href="#faq">SSS</a></li>
+012|MAG Nails Rodos’ta nerede?
+013|MAG Nails and Beauty Shop, Yunanistan’ın Rodos adasında, Rodos şehir merkezinde Alexandrou Papadiamanti 4 adresinde bulunan bir tırnak ve güzellik salonudur.
+014|Rodos’ta hangi tırnak ve güzellik hizmetlerini sunuyorsunuz?
+015|Manikür, kalıcı oje ve rubber base, jel ve acrygel ile tırnak güçlendirme, nail art, pedikür ve ayak bakımları, kalıcı kaş (powder brows), yarı kalıcı dudak makyajı, kirpik lifting ve boyama, kaş laminasyonu ve ağda.
+016|Rodos’ta tırnak randevusunu nasıl alırım?
+017|Treatwell üzerinden gece gündüz istediğiniz zaman online randevu alabilirsiniz. Ayrıca +30 22410 69344 numarasını arayabilir veya +30 6955 36 9825 numarasına WhatsApp mesajı gönderebilirsiniz.
+018|Rodos’ta kaş ve dudak için kalıcı makyaj yapıyor musunuz?
+019|Evet. Her kalıcı kaş yüzünüze göre sıfırdan tasarlanır. Powder brows, eski kaş dövmelerinin kapatılması ve yarı kalıcı lip blush uyguluyoruz; iyileşmenin ardından rötuş yapıyoruz.
+020|Pedikür ve topuk çatlakları için bakım yapıyor musunuz?
+021|Evet. Pedikür bakımımız kuru cildi ve topuk çatlaklarını giderir, ayaklarınızı yumuşak ve nemli bırakır. Ayrıca batık tırnak, nasır ve kalınlaşmış tırnakları da tedavi ediyoruz.
+022|Çalışma saatleriniz nedir?
+023|Pazartesi–Perşembe 09:00–20:00, Cuma 12:00–20:00, Cumartesi 09:00–17:00. Pazar kapalı.
+024|content="Rodos’ta tırnak, pedikür, kalıcı kaş, kirpik ve dudak. Online randevu alın."
+025|=
+026|=
+027|>Ürünler</a>
+028|>Hizmetler</a>
+029|>Galeri</a>
+030|<a href="#pedicure">Pedikür</a>
+031|<a href="#brows">Kaş</a>
+032|<a href="#lashes">Kirpik</a>
+033|<a href="#lips">Dudak</a>
+034|<a href="#about">Hakkımızda</a>
+035|<a href="#hours">Saatler</a>
+036|<a href="#visit">İletişim</a>
+037|>Randevu</a>
+038|aria-label="Menüyü aç"
+039|aria-label="MAG Nails stüdyosundan bir görünüm"
+040|aria-label="Aşağı kaydır"
+041|<span class="scroll-down__text">Kaydır</span>
+042|<p class="eyebrow reveal">Ritzy Nails · Mağaza</p>
+043|Ürünlerimizi <em>keşfedin</em></h2>
+044|Builder jeller, bazlar ve kalıcı ojeler: stüdyoda kullandığımız profesyonel ürünlerin aynısı, artık sizin için de.
+045|<span>Ürünlerimizi görün</span>
+046|>E-mağazaya git ↗</a>
+047|Sizi <em>anlatan</em> detaylar.</h1>
+048|>Online randevu</a>
+049|>Hizmetleri gör</a>
+050|>Ürünlerimiz</a>
+051|aria-label="Treatwell’de hemen randevu alın"
+052|lengthAdjust="spacing">RANDEVU AL · NAILS &amp; BEAUTY · RANDEVU AL · NAILS &amp; BEAUTY ·</textPath>
+053|<span>Manikür</span><i>✦</i><span>Pedikür</span><i>✦</i><span>Kalıcı Oje</span><i>✦</i><span>Nail Art</span><i>✦</i><span>Kaş &amp; Kirpik</span><i>✦</i><span>Ağda</span><i>✦</i>
+054|>01 — Hizmetler<
+055|>Hizmetlerimiz</h2>
+056|data-tab="nails">Tırnak</button>
+057|data-tab="feet">Pedikür</button>
+058|data-tab="beauty">Güzellik</button>
+059|>Randevu →</a>
+060|<h3>Manikür</h3><p>Şekillendirme, kütikül bakımı &amp; oje</p>
+061|<h3>Rubber Base</h3><p>Doğal tırnaklar için uzun ömürlü, güçlü ve esnek baz</p>
+062|<h3>Jel &amp; Acrygel Güçlendirme</h3><p>Doğal tırnaklarınıza ekstra dayanıklılık</p>
+063|<h3>Nail Art</h3><p>French, ombre ve size özel tasarımlar</p>
+064|<h3>Erkek Manikürü</h3><p>Temiz, bakımlı ve doğal</p>
+065|<h3>Tırnak &amp; Jel Çıkarma</h3><p>Doğal tırnağı koruyan nazik çıkarma</p>
+066|<h3>Ojeli Pedikür</h3><p>Seçtiğiniz renkle tam ayak bakımı</p>
+067|<h3>Pedikür Bakımı</h3><p>Kuru cilt ve topuk çatlakları için derin bakım</p>
+068|<h3>Ayak Bakımları</h3><p>Batık tırnak, nasır, kalınlaşmış &amp; sorunlu tırnaklar</p>
+069|<h3>Kalıcı Kaş (Powder Brows)</h3><p>Yüzünüze göre sıfırdan tasarlanır</p>
+070|<h3>Kaş Dövmesi Kapatma</h3><p>Eski dövmenin üzerine taze ve doğal bir görünüm</p>
+071|<h3>Yarı Kalıcı Dudak Makyajı</h3><p>Lip blush ve aquarelle lips, yumuşak doğal renk</p>
+072|<h3>Kaş Şekillendirme</h3><p>Ağda, cımbız veya iple</p>
+073|<h3>Kaş Laminasyonu</h3><p>Daha dolgun, taranmış ve belirgin kaşlar</p>
+074|<h3>Kaş Boyama</h3><p>Kaşlarınıza renk ve belirginlik</p>
+075|<h3>Kirpik Lifting &amp; Boyama</h3><p>Kendi kirpiklerinize doğal kıvrım ve renk</p>
+076|<h3>Yüz Ağdası</h3><p>Üst dudak ve yüz</p>
+077|>02 — Çalışmalarımız<
+078|<em>MAG</em>’de yapıldı</h2>
+079|Stüdyomuzdan gerçek çalışmalar. Yakından görmek için bir fotoğrafa veya videoya dokunun.
+080|>03 — Pedikür<
+081|<em>Yumuşacık</em> adımlar</h2>
+082|<p class="eyebrow reveal">Öncesi &amp; sonrası</p>
+083|Kuru, çatlak topuklardan yumuşak, sağlıklı ayaklara
+084|Pedikürümüz tüm ayağa bakım yapar: kuru cilt ve topuk çatlakları nazikçe giderilir, cilt pürüzsüzleştirilip nemlendirilir, tırnaklarınız şekillendirilip en sevdiğiniz renkle tamamlanır.
+085|Farkı görmek için fotoğraftaki çubuğu kaydırın
+086|alt="Pedikür sonrası: pürüzsüz, sağlıklı topuklar"
+087|alt="Pedikür öncesi: kuru, çatlak topuklar"
+088|aria-hidden="true">Öncesi</span>
+089|aria-hidden="true">Sonrası</span>
+090|aria-label="Öncesi ve sonrasını karşılaştırın: sonucu daha çok görmek için sola kaydırın"
+091|>04 — Kaş<
+092|Size özel <em>tasarlanmış</em> kaşlar</h2>
+093|aria-label="Yeni kalıcı kaşlarını gösteren müşteri"
+094|<p class="eyebrow reveal">Kalıcı makyaj</p>
+095|Sıfırdan çizilen kalıcı kaşlar
+096|Her kalıcı kaş bir tasarımla başlar. Önce şekli ölçüp yüzünüze çiziyor, birlikte onaylıyor ve ancak ondan sonra başlıyoruz; böylece sonuç yüz hatlarınıza uyar ve doğal görünür.
+097|<h4>Tasarım</h4><p>Şekil ölçülür ve yüzünüze uygun olarak çizilir.</p>
+098|<h4>Dövme</h4><p>Yumuşak powder brows veya eski dövmenin kapatılması.</p>
+099|<h4>Rötuş</h4><p>İyileşmenin ardından sonucu mükemmelleştiriyoruz.</p>
+100|aria-label="Sonuçları filtrele"
+101|aria-pressed="true">Tümü <span
+102|aria-pressed="false">Öncesi &amp; sonrası <span
+103|>05 — Kirpik<
+104|Bakışlarınızı <em>kaldıran</em> kirpikler</h2>
+105|<p class="eyebrow reveal">Kirpik lifting &amp; kaş bakımı</p>
+106|Kendi kirpikleriniz, güzelce kaldırılmış
+107|Takma kirpik yok, yapıştırıcı yok: kirpik lifting doğal kirpiklerinize kıvrım verip bakışınızı açar, boyama ise derinlik katar. Haftalarca süren taze ve bakımlı bir görünüm için kaş laminasyonu veya kaş şekillendirme ile birleştirin.
+108|<h4>Kirpik lifting &amp; boyama</h4><p>Kendi kirpiklerinize doğal kıvrım ve daha koyu renk.</p>
+109|<h4>Kaş laminasyonu</h4><p>Taranmış, daha dolgun ve kusursuz sabitlenmiş kaşlar.</p>
+110|<h4>Kaş şekillendirme &amp; boyama</h4><p>Gözlerinizi çerçeveleyen temiz şekil ve renk.</p>
+111|Güzel uyanın · zahmetsizce doğal kalın
+112|aria-label="Kirpik lifting ve boyama, öncesi ve sonrası"
+113|aria-label="Kirpik sonuçlarını filtrele"
+114|aria-pressed="false">Kaş laminasyonu <span
+115|>06 — Dudak<
+116|<em>Yumuşak</em> tonlarla dudaklar</h2>
+117|<p class="eyebrow reveal">Yarı kalıcı makyaj</p>
+118|>Yarı kalıcı dudak makyajı</h3>
+119|Dudaklarınız için yumuşak, doğal görünümlü renk ve kontur. Tonu ve şekli yüzünüze göre birlikte seçiyoruz; böylece dudaklarınız rujsuz da her gün taze görünür.
+120|<h4>Renk</h4><p>Yumuşak pembeden koyu kırmızıya, size uygun tonu seçiyoruz.</p>
+121|<h4>Şekil</h4><p>Dudak konturu tasarlanır ve renk nazikçe uygulanır.</p>
+122|<h4>İyileşme &amp; yenileme</h4><p>Renk iyileştikçe yumuşar ve daha sonra yenilenebilir.</p>
+123|Lip blush · aquarelle lips · renk yenileme
+124|aria-label="Yarı kalıcı dudak renginin yakın çekimi"
+125|aria-label="Dudak sonuçlarını filtrele"
+126|aria-pressed="false">İyileşmiş sonuçlar <span
+127|aria-label="Çalışmalarımız" hidden
+128|aria-label="Kapat"
+129|aria-label="Önceki"
+130|aria-label="Sonraki"
+131|aria-label="Online mağaza"
+132|<p class="eyebrow reveal">Online alışveriş</p>
+133|<em>Sevdiğimiz</em> ürünler, şimdi sizin için</h2>
+134|Ritzy Nails kalıcı ojeleri, builder bazları ve tırnak bakım ürünleri; stüdyoda kullandığımız ürünlerin aynısı. Online sipariş verin, kapınıza gelsin.
+135|<span>E-mağazayı ziyaret edin</span>
+136|alt="MAG Nails stüdyosunda jel manikür yapan bir tırnak uzmanı"
+137|>07 — Stüdyo<
+138|Temiz çizgiler. <em>Özenli</em> eller.</h2>
+139|MAG Nails &amp; Beauty Shop’ta güzel tırnakların detaylarda saklı olduğuna inanıyoruz: kusursuz şekil, temiz kütikül hattı ve kalıcı renk. Her randevu bir görüşmeyle başlar; böylece tam istediğiniz sonuçla ayrılırsınız.
+140|Her müşteri için sterilize edilmiş aletler
+141|Premium jel &amp; oje markaları
+142|İsteğe özel nail art
+143|Rahat, samimi atmosfer
+144|>08 — Ziyaretiniz<
+145|>Nasıl çalışır</h2>
+146|<h3>Randevu</h3><p>Size uygun hizmeti ve saati seçin.</p>
+147|<h3>Görüşme</h3><p>Şekli, uzunluğu ve rengi birlikte belirleriz.</p>
+148|<h3>Rahatlama</h3><p>Biz detaylarla ilgilenirken arkanıza yaslanın.</p>
+149|<h3>Parlama</h3><p>Bakmaya doyamayacağınız tırnaklarla ayrılın.</p>
+150|>09 — Yorumlar<
+151|<em>Müşterilerimizin</em> favorisi</h2>
+152|</b> yorum</span>
+153|>10 — Randevular<
+154|<em>Anınızı</em> ayırtın</h2>
+155|Tüm randevular Treatwell üzerinden online alınır. Hizmetinizi seçin, uygun saatleri görün ve gece gündüz birkaç tıklamayla randevu alın.
+156|<span>Online randevu</span>
+157|<li><b>1</b>Hizmetinizi seçin</li>
+158|<li><b>2</b>Boş bir saat seçin</li>
+159|<li><b>3</b>Hepsi bu — stüdyoda görüşmek üzere</li>
+160|>11 — Çalışma saatleri<
+161|Bizi ne zaman <em>bulabilirsiniz</em></h2>
+162|Rodos saati <b>
+163|>12 — İletişim<
+164|>Bizi ziyaret edin</h2>
+165|<h3>Adres</h3>
+166|<h3>İletişim</h3>
+167|aria-label="İletişim ve randevu"
+168|<span class="fab__label">Instagram’da takip edin</span>
+169|<span class="fab__label">Ürünlerimiz</span>
+170|<span class="fab__label">Online randevu</span>
+171|<span class="fab__label">WhatsApp’tan mesaj</span>
+172|aria-label="Bize ulaşın veya randevu alın"
+173|<span>Bize yorum bırakın</span>
+174|<p>MAG’e geldiniz mi? Düşüncelerinizi duymaktan mutluluk duyarız.</p>
+175|<span>Google’da yorum yazın</span>
+176|<span>Yorum yazın</span>
+177|Tırnak · Kaş · Kirpik · Dudak · Pedikür ·
+178|Rodos’un kalbinde tırnak, kaş, kirpik &amp; yarı kalıcı makyaj.
+179|aria-label="Alt bilgi"
+180|<h3>Keşfedin</h3>
+181|<li><a href="#gallery">Çalışmalarımız</a></li>
+182|<li><a href="#reviews">Yorumlar</a></li>
+183|<h3>Ziyaret &amp; iletişim</h3>
+184|<h3>Çalışma saatleri</h3>
+185|MAG Nails &amp; Beauty Shop · Rodos</p>
+186|aria-label="Başa dön"
+187|<title>Rodos’ta Ritzy Nails Ürünleri · Builder Jel, Baz &amp; Kalıcı Oje · MAG Nails</title>
+188|=
+189|=
+190|<meta property="og:title" content="Ürünlerimiz · MAG Nails &amp; Beauty Shop" />
+191|<a href="index.html" class="pnav__back">← Siteye dön</a>
+192|>E-mağazaya git ↗</a>
+193|<p class="eyebrow reveal">Online alışveriş · Profesyonel tırnak ürünleri</p>
+194|<em>Ürünlerimiz</em></h1>
+195|Stüdyoda her gün kullandığımız builder jeller, bazlar ve kalıcı ojeler. Ritzy Nails e-mağazasından sipariş vermek için bir ürüne dokunun.
+196|aria-label="Ürünleri filtrele"
+197|aria-pressed="true">Tümü <span
+198|aria-pressed="false">Builder jeller <span
+199|aria-pressed="false">Bazlar <span
+200|aria-pressed="false">Kalıcı oje <span
+201|aria-pressed="false">Nail art <span
+202|<em>Favorilerinizi</em> bulun</h2>
+203|Tüm Ritzy Nails serisini, her renk ve boyutta, online mağazada keşfedin.
+204|<span>E-mağazayı ziyaret edin</span>
+205|MAG Nails &amp; Beauty Shop · Rodos</p>
+206|aria-label="Başa dön"
