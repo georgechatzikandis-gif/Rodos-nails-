@@ -20,7 +20,7 @@
 020|Bieten Sie Pediküre und Behandlungen für rissige Fersen an?
 021|Ja. Unsere Pediküre-Behandlung entfernt trockene Haut und rissige Fersen und hinterlässt weiche, gepflegte Füße. Wir behandeln auch eingewachsene Nägel, Hornhaut, Hühneraugen und verdickte Nägel.
 022|Wie sind Ihre Öffnungszeiten?
-023|Montag bis Donnerstag 09:00 bis 20:00, Freitag 12:00 bis 20:00, Samstag 09:00 bis 17:00. Sonntag geschlossen.
+023|Montag bis Samstag 09:00 bis 20:00. Sonntag geschlossen.
 024|content="Nägel, Pediküre, Permanent Make-up, Wimpern und Lippen auf Rhodos. Online buchen."
 025|=
 026|=

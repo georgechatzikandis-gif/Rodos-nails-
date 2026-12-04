@@ -20,7 +20,7 @@
 020|Teettekö pedikyyriä ja hoitoja halkeilleille kantapäille?
 021|Kyllä. Pedikyyrihoitomme poistaa kuivan ihon ja halkeamat kantapäistä ja jättää jalat pehmeiksi ja kosteutetuiksi. Hoidamme myös sisäänkasvaneita kynsiä, kovettumia, känsiä ja paksuuntuneita kynsiä.
 022|Mitkä ovat aukioloaikanne?
-023|Maanantaista torstaihin 09:00–20:00, perjantaina 12:00–20:00, lauantaina 09:00–17:00. Sunnuntaina suljettu.
+023|Maanantaista lauantaihin 09:00–20:00. Sunnuntaina suljettu.
 024|content="Kynnet, pedikyyri, kestopigmentoidut kulmat, ripset ja huulet Rodoksella. Varaa verkossa."
 025|=
 026|=

@@ -20,7 +20,7 @@
 020|Pedikür ve topuk çatlakları için bakım yapıyor musunuz?
 021|Evet. Pedikür bakımımız kuru cildi ve topuk çatlaklarını giderir, ayaklarınızı yumuşak ve nemli bırakır. Ayrıca batık tırnak, nasır ve kalınlaşmış tırnakları da tedavi ediyoruz.
 022|Çalışma saatleriniz nedir?
-023|Pazartesi–Perşembe 09:00–20:00, Cuma 12:00–20:00, Cumartesi 09:00–17:00. Pazar kapalı.
+023|Pazartesi–Cumartesi 09:00–20:00. Pazar kapalı.
 024|content="Rodos’ta tırnak, pedikür, kalıcı kaş, kirpik ve dudak. Online randevu alın."
 025|=
 026|=

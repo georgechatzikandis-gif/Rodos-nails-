@@ -20,7 +20,7 @@
 020|Proposez-vous la pédicure et des soins pour les talons crevassés ?
 021|Oui. Notre soin pédicure élimine la peau sèche et les talons crevassés et laisse vos pieds doux et hydratés. Nous traitons aussi les ongles incarnés, les callosités, les cors et les ongles épaissis.
 022|Quels sont vos horaires d’ouverture ?
-023|Du lundi au jeudi de 09:00 à 20:00, le vendredi de 12:00 à 20:00, le samedi de 09:00 à 17:00. Fermé le dimanche.
+023|Du lundi au samedi de 09:00 à 20:00. Fermé le dimanche.
 024|content="Ongles, pédicure, sourcils permanents, cils et lèvres à Rhodes. Réservez en ligne."
 025|=
 026|=
