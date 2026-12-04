@@ -204,3 +204,4 @@
 204|<span>Naar de webshop</span>
 205|MAG Nails &amp; Beauty Shop · Rhodos</p>
 206|aria-label="Terug naar boven"
+207|<span class="hours-pill__text">Openingstijden</span>

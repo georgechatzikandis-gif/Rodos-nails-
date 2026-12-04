@@ -204,3 +204,4 @@
 204|<span>Visita l’e-shop</span>
 205|MAG Nails &amp; Beauty Shop · Rodi</p>
 206|aria-label="Torna su"
+207|<span class="hours-pill__text">Orari di apertura</span>

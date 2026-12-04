@@ -204,3 +204,4 @@
 204|<span>Към онлайн магазина</span>
 205|MAG Nails &amp; Beauty Shop · Родос</p>
 206|aria-label="Към началото"
+207|<span class="hours-pill__text">Работно време</span>

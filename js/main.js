@@ -455,6 +455,7 @@ const T = {
       }
     }
     statusEl.dataset.state = state;
+    $$(".hours-pill").forEach(p => { p.dataset.state = state; });
     $(".status__text").textContent = label;
     $(".status__detail").textContent = detail;
     $(".status__count").textContent = count;

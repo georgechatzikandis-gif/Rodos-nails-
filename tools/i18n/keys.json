@@ -822,5 +822,9 @@
  {
   "page": "products",
   "en": "aria-label=\"Back to top\""
+ },
+ {
+  "page": "index",
+  "en": "<span class=\"hours-pill__text\">Opening hours</span>"
  }
 ]

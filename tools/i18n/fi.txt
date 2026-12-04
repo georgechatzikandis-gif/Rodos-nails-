@@ -204,3 +204,4 @@
 204|<span>Siirry verkkokauppaan</span>
 205|MAG Nails &amp; Beauty Shop · Rodos</p>
 206|aria-label="Takaisin ylös"
+207|<span class="hours-pill__text">Aukioloajat</span>

@@ -1038,3 +1038,24 @@ a.rating:hover { border-color: var(--ink); transform: translateY(-5px); }
 }
 .nav.is-open ~ .music { opacity: 0; pointer-events: none; }
 @media (max-width: 820px) { .hero .badge { display: none; } } /* on phones the spinning badge would sit under the music button; the booking buttons are right above it */
+
+/* ---------- "Opening hours" button on the hero video (top-left; language button is top-right) ---------- */
+.hours-pill {
+  position: absolute; top: 18px; left: var(--gutter); z-index: 3;
+  display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 14px 0 12px; border-radius: 20px;
+  border: 1px solid rgba(255,255,255,.55); background: rgba(22,22,22,.28); color: #fff;
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  font-size: 12px; font-weight: 600; letter-spacing: .08em;
+  opacity: 0; transition: opacity 1s var(--ease) 2s, background .3s, color .3s, border-color .3s;
+}
+.is-loaded .hours-pill { opacity: 1; }
+.hours-pill svg { width: 16px; height: 16px; }
+.hours-pill:hover { background: #fff; color: var(--ink); border-color: #fff; }
+.hours-pill__dot { position: relative; width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.6); flex: none; }
+.hours-pill[data-state="open"] .hours-pill__dot { background: #3ccf7c; }
+.hours-pill[data-state="closing"] .hours-pill__dot { background: #f0a24a; }
+.hours-pill[data-state="closed"] .hours-pill__dot { background: var(--rose); }
+.hours-pill[data-state="open"] .hours-pill__dot::after, .hours-pill[data-state="closing"] .hours-pill__dot::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%; background: inherit; animation: waPulse 2s ease-out infinite;
+}
+@media (max-width: 400px) { .hours-pill { font-size: 11px; letter-spacing: .04em; padding: 0 12px 0 10px; } }

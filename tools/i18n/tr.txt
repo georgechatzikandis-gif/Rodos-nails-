@@ -204,3 +204,4 @@
 204|<span>E-mağazayı ziyaret edin</span>
 205|MAG Nails &amp; Beauty Shop · Rodos</p>
 206|aria-label="Başa dön"
+207|<span class="hours-pill__text">Çalışma saatleri</span>

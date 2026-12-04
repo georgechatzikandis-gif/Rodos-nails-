@@ -204,3 +204,4 @@
 204|<span>Επισκεφθείτε το e-shop</span>
 205|MAG Nails &amp; Beauty Shop · Ρόδος</p>
 206|aria-label="Επιστροφή στην αρχή"
+207|<span class="hours-pill__text">Ωράριο λειτουργίας</span>

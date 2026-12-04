@@ -204,3 +204,4 @@
 204|<span>Visiter la boutique</span>
 205|MAG Nails &amp; Beauty Shop · Rhodes</p>
 206|aria-label="Retour en haut"
+207|<span class="hours-pill__text">Horaires d’ouverture</span>
